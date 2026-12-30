@@ -1,0 +1,3302 @@
+[
+  {
+    "id": "tr_hayvan_A_001",
+    "category": "hayvan",
+    "letter": "A",
+    "rule": "starts",
+    "clue": "Ormanların kralı olarak bilinen yırtıcı",
+    "answer": "aslan",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_hayvan_A_002",
+    "category": "hayvan",
+    "letter": "A",
+    "rule": "starts",
+    "clue": "Kış uykusuna yatan iri orman memelisi",
+    "answer": "ayı",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_hayvan_A_003",
+    "category": "hayvan",
+    "letter": "A",
+    "rule": "starts",
+    "clue": "Kuyruğunda zehirli iğnesi olan eklembacaklı",
+    "answer": "akrep",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "tr_hayvan_A_004",
+    "category": "hayvan",
+    "letter": "A",
+    "rule": "starts",
+    "clue": "Sekiz kollu zeki deniz canlısı",
+    "answer": "ahtapot",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "tr_meslek_A_001",
+    "category": "meslek",
+    "letter": "A",
+    "rule": "starts",
+    "clue": "Yemek pişirmeyi meslek edinen kişi",
+    "answer": "aşçı",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_meslek_A_002",
+    "category": "meslek",
+    "letter": "A",
+    "rule": "starts",
+    "clue": "Mahkemede müvekkilini savunan hukukçu",
+    "answer": "avukat",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_meslek_A_003",
+    "category": "meslek",
+    "letter": "A",
+    "rule": "starts",
+    "clue": "Uzay araçlarında görev yapan kişi",
+    "answer": "astronot",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "tr_sehir_A_001",
+    "category": "sehir",
+    "letter": "A",
+    "rule": "starts",
+    "clue": "Türkiye'nin başkenti",
+    "answer": "ankara",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_sehir_A_002",
+    "category": "sehir",
+    "letter": "A",
+    "rule": "starts",
+    "clue": "Akdeniz'in turizm başkenti olan il",
+    "answer": "antalya",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_sehir_A_003",
+    "category": "sehir",
+    "letter": "A",
+    "rule": "starts",
+    "clue": "Kebap ve şalgamıyla ünlü güney ili",
+    "answer": "adana",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_yiyecek_icecek_A_001",
+    "category": "yiyecek_icecek",
+    "letter": "A",
+    "rule": "starts",
+    "clue": "Yoğurt, su ve tuzla yapılan serinletici içecek",
+    "answer": "ayran",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_yiyecek_icecek_A_002",
+    "category": "yiyecek_icecek",
+    "letter": "A",
+    "rule": "starts",
+    "clue": "Alt kısmı geniş, tatlı meyve",
+    "answer": "armut",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_esya_A_001",
+    "category": "esya",
+    "letter": "A",
+    "rule": "starts",
+    "clue": "Görüntüyü yansıtan cam eşya",
+    "answer": "ayna",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_esya_A_002",
+    "category": "esya",
+    "letter": "A",
+    "rule": "starts",
+    "clue": "Kilidi açıp kapatan metal araç",
+    "answer": "anahtar",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_spor_A_001",
+    "category": "spor",
+    "letter": "A",
+    "rule": "starts",
+    "clue": "Koşu, atlama ve atma branşlarını kapsayan spor",
+    "answer": "atletizm",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "tr_genel_kultur_A_001",
+    "category": "genel_kultur",
+    "letter": "A",
+    "rule": "starts",
+    "clue": "Haritaların toplandığı kitap",
+    "answer": "atlas",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "tr_genel_kultur_A_002",
+    "category": "genel_kultur",
+    "letter": "A",
+    "rule": "starts",
+    "clue": "Türkiye'nin güneyindeki deniz",
+    "answer": "akdeniz",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_hayvan_B_001",
+    "category": "hayvan",
+    "letter": "B",
+    "rule": "starts",
+    "clue": "Denizde yaşayan en büyük memeli",
+    "answer": "balina",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_hayvan_B_002",
+    "category": "hayvan",
+    "letter": "B",
+    "rule": "starts",
+    "clue": "Gece avlanan, iri gözlü kuş",
+    "answer": "baykuş",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_hayvan_B_003",
+    "category": "hayvan",
+    "letter": "B",
+    "rule": "starts",
+    "clue": "Güzel ötüşüyle ünlü küçük kuş",
+    "answer": "bülbül",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "tr_meslek_B_001",
+    "category": "meslek",
+    "letter": "B",
+    "rule": "starts",
+    "clue": "Erkek saç ve sakal kesimi yapan usta",
+    "answer": "berber",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_meslek_B_002",
+    "category": "meslek",
+    "letter": "B",
+    "rule": "starts",
+    "clue": "Mahallede temel gıda satan esnaf",
+    "answer": "bakkal",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_sehir_B_001",
+    "category": "sehir",
+    "letter": "B",
+    "rule": "starts",
+    "clue": "Uludağ ve İskender kebabı ile ünlü il",
+    "answer": "bursa",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_sehir_B_002",
+    "category": "sehir",
+    "letter": "B",
+    "rule": "starts",
+    "clue": "Yedigöller ve aşçılarıyla tanınan il",
+    "answer": "bolu",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "tr_yiyecek_icecek_B_001",
+    "category": "yiyecek_icecek",
+    "letter": "B",
+    "rule": "starts",
+    "clue": "Yufka ile yapılan peynirli veya kıymalı hamur işi",
+    "answer": "börek",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_yiyecek_icecek_B_002",
+    "category": "yiyecek_icecek",
+    "letter": "B",
+    "rule": "starts",
+    "clue": "İnce yufkalı, şerbetli ve fıstıklı tatlı",
+    "answer": "baklava",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_esya_B_001",
+    "category": "esya",
+    "letter": "B",
+    "rule": "starts",
+    "clue": "Su veya içecek içmek için kullanılan kap",
+    "answer": "bardak",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_esya_B_002",
+    "category": "esya",
+    "letter": "B",
+    "rule": "starts",
+    "clue": "Yolculukta eşya taşımaya yarayan çanta",
+    "answer": "bavul",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_spor_B_001",
+    "category": "spor",
+    "letter": "B",
+    "rule": "starts",
+    "clue": "Topun potadan geçirildiği salon sporu",
+    "answer": "basketbol",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_spor_B_002",
+    "category": "spor",
+    "letter": "B",
+    "rule": "starts",
+    "clue": "Eldivenlerle ringde yapılan dövüş sporu",
+    "answer": "boks",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_genel_kultur_B_001",
+    "category": "genel_kultur",
+    "letter": "B",
+    "rule": "starts",
+    "clue": "Bir ülkeyi simgeleyen kumaş sembol",
+    "answer": "bayrak",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_genel_kultur_B_002",
+    "category": "genel_kultur",
+    "letter": "B",
+    "rule": "starts",
+    "clue": "Verileri işleyen elektronik makine",
+    "answer": "bilgisayar",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_hayvan_C_001",
+    "category": "hayvan",
+    "letter": "C",
+    "rule": "starts",
+    "clue": "Yumurtadan yeni çıkmış küçük kümes hayvanı",
+    "answer": "civciv",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_hayvan_C_002",
+    "category": "hayvan",
+    "letter": "C",
+    "rule": "starts",
+    "clue": "Zarif yapılı, hızlı koşan otçul hayvan",
+    "answer": "ceylan",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "tr_meslek_C_001",
+    "category": "meslek",
+    "letter": "C",
+    "rule": "starts",
+    "clue": "Ameliyat yapan uzman doktor",
+    "answer": "cerrah",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "tr_meslek_C_002",
+    "category": "meslek",
+    "letter": "C",
+    "rule": "starts",
+    "clue": "Havuz veya sahilde boğulmayı önleyen görevli",
+    "answer": "cankurtaran",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "tr_sehir_C_001",
+    "category": "sehir",
+    "letter": "C",
+    "rule": "starts",
+    "clue": "Şanlıurfa'nın sınır ilçelerinden biri",
+    "answer": "ceylanpınar",
+    "accept": [],
+    "difficulty": 3
+  },
+  {
+    "id": "tr_yiyecek_icecek_C_001",
+    "category": "yiyecek_icecek",
+    "letter": "C",
+    "rule": "starts",
+    "clue": "Yoğurt, salatalık ve sarımsakla yapılan soğuk yiyecek",
+    "answer": "cacık",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_yiyecek_icecek_C_002",
+    "category": "yiyecek_icecek",
+    "letter": "C",
+    "rule": "starts",
+    "clue": "Sert kabuklu, beyne benzeyen kuruyemiş",
+    "answer": "ceviz",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_esya_C_001",
+    "category": "esya",
+    "letter": "C",
+    "rule": "starts",
+    "clue": "Uzunluk ölçmeye ve düz çizgi çizmeye yarayan araç",
+    "answer": "cetvel",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_esya_C_002",
+    "category": "esya",
+    "letter": "C",
+    "rule": "starts",
+    "clue": "Para ve kart taşımaya yarayan küçük eşya",
+    "answer": "cüzdan",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_spor_C_001",
+    "category": "spor",
+    "letter": "C",
+    "rule": "starts",
+    "clue": "At üzerinde sopayla oynanan geleneksel spor",
+    "answer": "cirit",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "tr_genel_kultur_C_001",
+    "category": "genel_kultur",
+    "letter": "C",
+    "rule": "starts",
+    "clue": "Yeryüzünü inceleyen bilim dalı",
+    "answer": "coğrafya",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "tr_genel_kultur_C_002",
+    "category": "genel_kultur",
+    "letter": "C",
+    "rule": "starts",
+    "clue": "Halkın yönetime katıldığı yönetim biçimi",
+    "answer": "cumhuriyet",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "tr_hayvan_Ç_001",
+    "category": "hayvan",
+    "letter": "Ç",
+    "rule": "starts",
+    "clue": "Dünyanın en hızlı koşan kara hayvanı",
+    "answer": "çita",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_hayvan_Ç_002",
+    "category": "hayvan",
+    "letter": "Ç",
+    "rule": "starts",
+    "clue": "Tilki ve kurda benzeyen yabani etçil",
+    "answer": "çakal",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "tr_meslek_Ç_001",
+    "category": "meslek",
+    "letter": "Ç",
+    "rule": "starts",
+    "clue": "Toprağı ekip biçerek üretim yapan kişi",
+    "answer": "çiftçi",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_meslek_Ç_002",
+    "category": "meslek",
+    "letter": "Ç",
+    "rule": "starts",
+    "clue": "Sürüyü otlatan ve koruyan kişi",
+    "answer": "çoban",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_sehir_Ç_001",
+    "category": "sehir",
+    "letter": "Ç",
+    "rule": "starts",
+    "clue": "Boğazı ve tarihi zaferiyle ünlü il",
+    "answer": "çanakkale",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_sehir_Ç_002",
+    "category": "sehir",
+    "letter": "Ç",
+    "rule": "starts",
+    "clue": "Leblebisiyle meşhur İç Anadolu ili",
+    "answer": "çorum",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_yiyecek_icecek_Ç_001",
+    "category": "yiyecek_icecek",
+    "letter": "Ç",
+    "rule": "starts",
+    "clue": "İnce belli bardakta içilen sıcak içecek",
+    "answer": "çay",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_yiyecek_icecek_Ç_002",
+    "category": "yiyecek_icecek",
+    "letter": "Ç",
+    "rule": "starts",
+    "clue": "Kırmızı, kokulu ve çekirdekli yaz meyvesi",
+    "answer": "çilek",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_yiyecek_icecek_Ç_003",
+    "category": "yiyecek_icecek",
+    "letter": "Ç",
+    "rule": "starts",
+    "clue": "Yemekten önce içilen sulu yemek",
+    "answer": "çorba",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_esya_Ç_001",
+    "category": "esya",
+    "letter": "Ç",
+    "rule": "starts",
+    "clue": "Eşya taşımaya yarayan saplı gereç",
+    "answer": "çanta",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_esya_Ç_002",
+    "category": "esya",
+    "letter": "Ç",
+    "rule": "starts",
+    "clue": "Yemek yerken kullanılan dişli mutfak aracı",
+    "answer": "çatal",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_spor_Ç_001",
+    "category": "spor",
+    "letter": "Ç",
+    "rule": "starts",
+    "clue": "Sopalarla çim sahada oynanan takım sporu",
+    "answer": "çim hokeyi",
+    "accept": [],
+    "difficulty": 3
+  },
+  {
+    "id": "tr_genel_kultur_Ç_001",
+    "category": "genel_kultur",
+    "letter": "Ç",
+    "rule": "starts",
+    "clue": "Çok az yağış alan kurak ve kumlu bölge",
+    "answer": "çöl",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_genel_kultur_Ç_002",
+    "category": "genel_kultur",
+    "letter": "Ç",
+    "rule": "starts",
+    "clue": "Bitkilerin renkli ve kokulu üreme organı",
+    "answer": "çiçek",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_hayvan_D_001",
+    "category": "hayvan",
+    "letter": "D",
+    "rule": "starts",
+    "clue": "Çölde yolculuklarda kullanılan hörgüçlü hayvan",
+    "answer": "deve",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_hayvan_D_002",
+    "category": "hayvan",
+    "letter": "D",
+    "rule": "starts",
+    "clue": "Burun yapısı düz, çiftlik veya yabanda yaşayan memeli",
+    "answer": "domuz",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_meslek_D_001",
+    "category": "meslek",
+    "letter": "D",
+    "rule": "starts",
+    "clue": "Hastaları muayene ve tedavi eden kişi",
+    "answer": "doktor",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_meslek_D_002",
+    "category": "meslek",
+    "letter": "D",
+    "rule": "starts",
+    "clue": "Ağız ve diş sağlığıyla ilgilenen hekim",
+    "answer": "dişçi",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_sehir_D_001",
+    "category": "sehir",
+    "letter": "D",
+    "rule": "starts",
+    "clue": "Pamukkale travertenleriyle ünlü il",
+    "answer": "denizli",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_sehir_D_002",
+    "category": "sehir",
+    "letter": "D",
+    "rule": "starts",
+    "clue": "Tarihi surları ve karpuzuyla ünlü il",
+    "answer": "diyarbakır",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "tr_yiyecek_icecek_D_001",
+    "category": "yiyecek_icecek",
+    "letter": "D",
+    "rule": "starts",
+    "clue": "Süt ve şekerle yapılan soğuk yaz tatlısı",
+    "answer": "dondurma",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_yiyecek_icecek_D_002",
+    "category": "yiyecek_icecek",
+    "letter": "D",
+    "rule": "starts",
+    "clue": "Dikey şişte pişirilen geleneksel et yemeği",
+    "answer": "döner",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_esya_D_001",
+    "category": "esya",
+    "letter": "D",
+    "rule": "starts",
+    "clue": "Yazı yazmak için sayfaları birleştirilmiş kırtasiye",
+    "answer": "defter",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_esya_D_002",
+    "category": "esya",
+    "letter": "D",
+    "rule": "starts",
+    "clue": "Giysi veya eşya saklanan mobilya",
+    "answer": "dolap",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_spor_D_001",
+    "category": "spor",
+    "letter": "D",
+    "rule": "starts",
+    "clue": "Su altına tüple veya nefessiz inme sporu",
+    "answer": "dalgıçlık",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "tr_genel_kultur_D_001",
+    "category": "genel_kultur",
+    "letter": "D",
+    "rule": "starts",
+    "clue": "Üzerinde yaşadığımız gezegen",
+    "answer": "dünya",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_genel_kultur_D_002",
+    "category": "genel_kultur",
+    "letter": "D",
+    "rule": "starts",
+    "clue": "Yer kabuğundaki kırılmalarla oluşan sarsıntı",
+    "answer": "deprem",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_hayvan_E_001",
+    "category": "hayvan",
+    "letter": "E",
+    "rule": "starts",
+    "clue": "Yük taşımakta kullanılan uzun kulaklı hayvan",
+    "answer": "eşek",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_hayvan_E_002",
+    "category": "hayvan",
+    "letter": "E",
+    "rule": "starts",
+    "clue": "Türkiye'de de yaşayan zehirli yılan türü",
+    "answer": "engerek",
+    "accept": [],
+    "difficulty": 3
+  },
+  {
+    "id": "tr_meslek_E_001",
+    "category": "meslek",
+    "letter": "E",
+    "rule": "starts",
+    "clue": "İlaçları hazırlayıp satan sağlık çalışanı",
+    "answer": "eczacı",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_meslek_E_002",
+    "category": "meslek",
+    "letter": "E",
+    "rule": "starts",
+    "clue": "Elektrik tesisatı kuran ve onaran usta",
+    "answer": "elektrikçi",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_sehir_E_001",
+    "category": "sehir",
+    "letter": "E",
+    "rule": "starts",
+    "clue": "Palandöken kayak merkeziyle ünlü il",
+    "answer": "erzurum",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_sehir_E_002",
+    "category": "sehir",
+    "letter": "E",
+    "rule": "starts",
+    "clue": "Porsuk Çayı ve üniversiteleriyle ünlü il",
+    "answer": "eskişehir",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_sehir_E_003",
+    "category": "sehir",
+    "letter": "E",
+    "rule": "starts",
+    "clue": "Selimiye Camii ve yağlı güreşleriyle ünlü il",
+    "answer": "edirne",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "tr_yiyecek_icecek_E_001",
+    "category": "yiyecek_icecek",
+    "letter": "E",
+    "rule": "starts",
+    "clue": "Kırmızı, sarı veya yeşil olabilen gevrek meyve",
+    "answer": "elma",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_yiyecek_icecek_E_002",
+    "category": "yiyecek_icecek",
+    "letter": "E",
+    "rule": "starts",
+    "clue": "Un, su ve maya ile pişirilen temel gıda",
+    "answer": "ekmek",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_esya_E_001",
+    "category": "esya",
+    "letter": "E",
+    "rule": "starts",
+    "clue": "Vücudu örten tek parça giysi",
+    "answer": "elbise",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_esya_E_002",
+    "category": "esya",
+    "letter": "E",
+    "rule": "starts",
+    "clue": "Görüntünün yansıdığı cihaz yüzeyi",
+    "answer": "ekran",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_spor_E_001",
+    "category": "spor",
+    "letter": "E",
+    "rule": "starts",
+    "clue": "Kılıçla yapılan zarif olimpik spor",
+    "answer": "eskrim",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "tr_genel_kultur_E_001",
+    "category": "genel_kultur",
+    "letter": "E",
+    "rule": "starts",
+    "clue": "Dünyayı kuzey ve güney diye ikiye bölen çizgi",
+    "answer": "ekvator",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "tr_genel_kultur_E_002",
+    "category": "genel_kultur",
+    "letter": "E",
+    "rule": "starts",
+    "clue": "Tüm yıldız ve galaksileri kapsayan sonsuzluk",
+    "answer": "evren",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "tr_hayvan_F_001",
+    "category": "hayvan",
+    "letter": "F",
+    "rule": "starts",
+    "clue": "Hortumlu ve dev kulaklı en büyük kara memelisi",
+    "answer": "fil",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_hayvan_F_002",
+    "category": "hayvan",
+    "letter": "F",
+    "rule": "starts",
+    "clue": "Peynir sevdiği söylenen küçük kemirgen",
+    "answer": "fare",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_hayvan_F_003",
+    "category": "hayvan",
+    "letter": "F",
+    "rule": "starts",
+    "clue": "Tek ayak üzerinde duran pembe kuş",
+    "answer": "flamingo",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "tr_meslek_F_001",
+    "category": "meslek",
+    "letter": "F",
+    "rule": "starts",
+    "clue": "Ekmek ve simit pişiren usta",
+    "answer": "fırıncı",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_meslek_F_002",
+    "category": "meslek",
+    "letter": "F",
+    "rule": "starts",
+    "clue": "Kamerayla anları ölümsüzleştiren kişi",
+    "answer": "fotoğrafçı",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_sehir_F_001",
+    "category": "sehir",
+    "letter": "F",
+    "rule": "starts",
+    "clue": "Ölüdeniz'i ile dünyaca ünlü ilçe",
+    "answer": "fethiye",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "tr_yiyecek_icecek_F_001",
+    "category": "yiyecek_icecek",
+    "letter": "F",
+    "rule": "starts",
+    "clue": "Karadeniz'de bol yetişen sert kabuklu kuruyemiş",
+    "answer": "fındık",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_yiyecek_icecek_F_002",
+    "category": "yiyecek_icecek",
+    "letter": "F",
+    "rule": "starts",
+    "clue": "Kuru veya taze olarak pişirilen baklagil",
+    "answer": "fasulye",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_esya_F_001",
+    "category": "esya",
+    "letter": "F",
+    "rule": "starts",
+    "clue": "Boyama veya temizlikte kullanılan kıllı araç",
+    "answer": "fırça",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_esya_F_002",
+    "category": "esya",
+    "letter": "F",
+    "rule": "starts",
+    "clue": "Karanlığı aydınlatan taşınabilir ışık kaynağı",
+    "answer": "fener",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_spor_F_001",
+    "category": "spor",
+    "letter": "F",
+    "rule": "starts",
+    "clue": "On birer kişilik iki takımla oynanan en popüler spor",
+    "answer": "futbol",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_genel_kultur_F_001",
+    "category": "genel_kultur",
+    "letter": "F",
+    "rule": "starts",
+    "clue": "Milyonlarca yıl önceden kalan canlı kalıntısı",
+    "answer": "fosil",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "tr_genel_kultur_F_002",
+    "category": "genel_kultur",
+    "letter": "F",
+    "rule": "starts",
+    "clue": "Madde ve enerjiyi inceleyen temel bilim",
+    "answer": "fizik",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "tr_hayvan_G_001",
+    "category": "hayvan",
+    "letter": "G",
+    "rule": "starts",
+    "clue": "Barışın simgesi olan, mektup taşımasıyla bilinen kuş",
+    "answer": "güvercin",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_hayvan_G_002",
+    "category": "hayvan",
+    "letter": "G",
+    "rule": "starts",
+    "clue": "Dallı boynuzları olan zarif orman hayvanı",
+    "answer": "geyik",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_hayvan_G_003",
+    "category": "hayvan",
+    "letter": "G",
+    "rule": "starts",
+    "clue": "Burnunda kalın boynuzu bulunan iri memeli",
+    "answer": "gergedan",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "tr_meslek_G_001",
+    "category": "meslek",
+    "letter": "G",
+    "rule": "starts",
+    "clue": "Haber toplayıp yazan basın çalışanı",
+    "answer": "gazeteci",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_meslek_G_002",
+    "category": "meslek",
+    "letter": "G",
+    "rule": "starts",
+    "clue": "Restoranda sipariş alıp servis yapan kişi",
+    "answer": "garson",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_sehir_G_001",
+    "category": "sehir",
+    "letter": "G",
+    "rule": "starts",
+    "clue": "Baklavası ve mutfağıyla ünlü güneydoğu ili",
+    "answer": "gaziantep",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_sehir_G_002",
+    "category": "sehir",
+    "letter": "G",
+    "rule": "starts",
+    "clue": "Fındığıyla tanınan Karadeniz ili",
+    "answer": "giresun",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "tr_yiyecek_icecek_G_001",
+    "category": "yiyecek_icecek",
+    "letter": "G",
+    "rule": "starts",
+    "clue": "Sacda pişirilen ince hamurlu yiyecek",
+    "answer": "gözleme",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_yiyecek_icecek_G_002",
+    "category": "yiyecek_icecek",
+    "letter": "G",
+    "rule": "starts",
+    "clue": "Meyve aromalı köpüklü soğuk içecek",
+    "answer": "gazoz",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_esya_G_001",
+    "category": "esya",
+    "letter": "G",
+    "rule": "starts",
+    "clue": "Daha iyi görmek veya güneşten korunmak için takılan eşya",
+    "answer": "gözlük",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_esya_G_002",
+    "category": "esya",
+    "letter": "G",
+    "rule": "starts",
+    "clue": "Altı telli, sevilen müzik aleti",
+    "answer": "gitar",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_spor_G_001",
+    "category": "spor",
+    "letter": "G",
+    "rule": "starts",
+    "clue": "İki rakibin birbirini sırtüstü getirmeye çalıştığı spor",
+    "answer": "güreş",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_spor_G_002",
+    "category": "spor",
+    "letter": "G",
+    "rule": "starts",
+    "clue": "Küçük topun sopayla deliklere sokulduğu spor",
+    "answer": "golf",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "tr_genel_kultur_G_001",
+    "category": "genel_kultur",
+    "letter": "G",
+    "rule": "starts",
+    "clue": "Dünyamızı ısıtan ve aydınlatan yıldız",
+    "answer": "güneş",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_genel_kultur_G_002",
+    "category": "genel_kultur",
+    "letter": "G",
+    "rule": "starts",
+    "clue": "Milyarlarca yıldızdan oluşan dev sistem",
+    "answer": "galaksi",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "tr_hayvan_Ğ_001",
+    "category": "hayvan",
+    "letter": "Ğ",
+    "rule": "contains",
+    "clue": "İri ve boynuzlu erkek sığır",
+    "answer": "boğa",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_hayvan_Ğ_002",
+    "category": "hayvan",
+    "letter": "Ğ",
+    "rule": "contains",
+    "clue": "Sarp kayalıklarda yaşayan çevik hayvan",
+    "answer": "dağ keçisi",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "tr_hayvan_Ğ_003",
+    "category": "hayvan",
+    "letter": "Ğ",
+    "rule": "contains",
+    "clue": "Sütü ve eti için beslenen büyükbaş hayvan",
+    "answer": "sığır",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "tr_meslek_Ğ_001",
+    "category": "meslek",
+    "letter": "Ğ",
+    "rule": "contains",
+    "clue": "Okulda ders anlatan eğitimci",
+    "answer": "öğretmen",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_sehir_Ğ_001",
+    "category": "sehir",
+    "letter": "Ğ",
+    "rule": "contains",
+    "clue": "Türkiye'nin en yüksek dağına ev sahipliği yapan il",
+    "answer": "ağrı",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_sehir_Ğ_002",
+    "category": "sehir",
+    "letter": "Ğ",
+    "rule": "contains",
+    "clue": "Bodrum ve Marmaris'in bağlı olduğu il",
+    "answer": "muğla",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "tr_yiyecek_icecek_Ğ_001",
+    "category": "yiyecek_icecek",
+    "letter": "Ğ",
+    "rule": "contains",
+    "clue": "Sütten mayalanarak yapılan beyaz gıda",
+    "answer": "yoğurt",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_yiyecek_icecek_Ğ_002",
+    "category": "yiyecek_icecek",
+    "letter": "Ğ",
+    "rule": "contains",
+    "clue": "Fırında pişen yumuşak tuzlu hamur işi",
+    "answer": "poğaça",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_esya_Ğ_001",
+    "category": "esya",
+    "letter": "Ğ",
+    "rule": "contains",
+    "clue": "Üzerine yazı yazılan ince yaprak",
+    "answer": "kağıt",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_esya_Ğ_002",
+    "category": "esya",
+    "letter": "Ğ",
+    "rule": "contains",
+    "clue": "Giysileri iliklemeye yarayan küçük parça",
+    "answer": "düğme",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_spor_Ğ_001",
+    "category": "spor",
+    "letter": "Ğ",
+    "rule": "contains",
+    "clue": "Yüksek zirvelere tırmanma sporu",
+    "answer": "dağcılık",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "tr_genel_kultur_Ğ_001",
+    "category": "genel_kultur",
+    "letter": "Ğ",
+    "rule": "contains",
+    "clue": "Bulutlardan düşen su damlaları",
+    "answer": "yağmur",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_genel_kultur_Ğ_002",
+    "category": "genel_kultur",
+    "letter": "Ğ",
+    "rule": "contains",
+    "clue": "Yağmur sonrası gökte beliren yedi renkli yay",
+    "answer": "gökkuşağı",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "tr_hayvan_H_001",
+    "category": "hayvan",
+    "letter": "H",
+    "rule": "starts",
+    "clue": "Ötüşüyle sabahı haber veren kümes hayvanı",
+    "answer": "horoz",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_hayvan_H_002",
+    "category": "hayvan",
+    "letter": "H",
+    "rule": "starts",
+    "clue": "Evde beslenen sevimli küçük kemirgen",
+    "answer": "hamster",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "tr_meslek_H_001",
+    "category": "meslek",
+    "letter": "H",
+    "rule": "starts",
+    "clue": "Mahkemede adaleti sağlayan karar verici",
+    "answer": "hakim",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_meslek_H_002",
+    "category": "meslek",
+    "letter": "H",
+    "rule": "starts",
+    "clue": "Hastanede hastalara bakım veren sağlık görevlisi",
+    "answer": "hemşire",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_sehir_H_001",
+    "category": "sehir",
+    "letter": "H",
+    "rule": "starts",
+    "clue": "Künefesi ve tarihiyle ünlü güney ili",
+    "answer": "hatay",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_yiyecek_icecek_H_001",
+    "category": "yiyecek_icecek",
+    "letter": "H",
+    "rule": "starts",
+    "clue": "Un veya irmikle yapılan geleneksel tatlı",
+    "answer": "helva",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_yiyecek_icecek_H_002",
+    "category": "yiyecek_icecek",
+    "letter": "H",
+    "rule": "starts",
+    "clue": "Turuncu renkli, göz dostu kök sebze",
+    "answer": "havuç",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_esya_H_001",
+    "category": "esya",
+    "letter": "H",
+    "rule": "starts",
+    "clue": "Odayı sıcak tutan dokuma yer örtüsü",
+    "answer": "halı",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_esya_H_002",
+    "category": "esya",
+    "letter": "H",
+    "rule": "starts",
+    "clue": "Kurulanmak için kullanılan yumuşak bez",
+    "answer": "havlu",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_spor_H_001",
+    "category": "spor",
+    "letter": "H",
+    "rule": "starts",
+    "clue": "Topun elle kaleye atıldığı takım sporu",
+    "answer": "hentbol",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "tr_spor_H_002",
+    "category": "spor",
+    "letter": "H",
+    "rule": "starts",
+    "clue": "Ağırlık kaldırmaya dayalı güç sporu",
+    "answer": "halter",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "tr_genel_kultur_H_001",
+    "category": "genel_kultur",
+    "letter": "H",
+    "rule": "starts",
+    "clue": "Yeryüzünün küçültülmüş düz çizimi",
+    "answer": "harita",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_genel_kultur_H_002",
+    "category": "genel_kultur",
+    "letter": "H",
+    "rule": "starts",
+    "clue": "Taş, mermer veya metalden yapılan sanat eseri",
+    "answer": "heykel",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "tr_hayvan_I_001",
+    "category": "hayvan",
+    "letter": "I",
+    "rule": "starts",
+    "clue": "Deniz tabanında yaşayan kıskaçlı kabuklu",
+    "answer": "ıstakoz",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "tr_meslek_I_001",
+    "category": "meslek",
+    "letter": "I",
+    "rule": "starts",
+    "clue": "Tarlada gündelik çalışan işçi",
+    "answer": "ırgat",
+    "accept": [],
+    "difficulty": 3
+  },
+  {
+    "id": "tr_sehir_I_001",
+    "category": "sehir",
+    "letter": "I",
+    "rule": "starts",
+    "clue": "Gülleri ve gölleriyle ünlü il",
+    "answer": "ısparta",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_sehir_I_002",
+    "category": "sehir",
+    "letter": "I",
+    "rule": "starts",
+    "clue": "Üç ülkeye sınırı olan doğu ili",
+    "answer": "ığdır",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "tr_yiyecek_icecek_I_001",
+    "category": "yiyecek_icecek",
+    "letter": "I",
+    "rule": "starts",
+    "clue": "Demir açısından zengin yeşil yapraklı sebze",
+    "answer": "ıspanak",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_yiyecek_icecek_I_002",
+    "category": "yiyecek_icecek",
+    "letter": "I",
+    "rule": "starts",
+    "clue": "Kışın içilen hoş kokulu bitki çayı",
+    "answer": "ıhlamur",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_esya_I_001",
+    "category": "esya",
+    "letter": "I",
+    "rule": "starts",
+    "clue": "Bulunduğu ortamı sıcak tutan cihaz",
+    "answer": "ısıtıcı",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_spor_I_001",
+    "category": "spor",
+    "letter": "I",
+    "rule": "starts",
+    "clue": "Egzersiz öncesi kasları hazırlama hareketleri",
+    "answer": "ısınma",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "tr_genel_kultur_I_001",
+    "category": "genel_kultur",
+    "letter": "I",
+    "rule": "starts",
+    "clue": "Denize dökülen büyük akarsu",
+    "answer": "ırmak",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_genel_kultur_I_002",
+    "category": "genel_kultur",
+    "letter": "I",
+    "rule": "starts",
+    "clue": "Görmemizi sağlayan enerji türü",
+    "answer": "ışık",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_hayvan_İ_001",
+    "category": "hayvan",
+    "letter": "İ",
+    "rule": "starts",
+    "clue": "Sütü ve eti için beslenen evcil hayvan",
+    "answer": "inek",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_hayvan_İ_002",
+    "category": "hayvan",
+    "letter": "İ",
+    "rule": "starts",
+    "clue": "İçinde inci oluşturabilen deniz kabuklusu",
+    "answer": "istiridye",
+    "accept": [],
+    "difficulty": 3
+  },
+  {
+    "id": "tr_meslek_İ_001",
+    "category": "meslek",
+    "letter": "İ",
+    "rule": "starts",
+    "clue": "Yangın söndüren ve can kurtaran kahraman",
+    "answer": "itfaiyeci",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_meslek_İ_002",
+    "category": "meslek",
+    "letter": "İ",
+    "rule": "starts",
+    "clue": "Camide namaz kıldıran din görevlisi",
+    "answer": "imam",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_sehir_İ_001",
+    "category": "sehir",
+    "letter": "İ",
+    "rule": "starts",
+    "clue": "İki kıtayı birleştiren en kalabalık şehir",
+    "answer": "istanbul",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_sehir_İ_002",
+    "category": "sehir",
+    "letter": "İ",
+    "rule": "starts",
+    "clue": "Ege'nin incisi olarak bilinen büyükşehir",
+    "answer": "izmir",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_yiyecek_icecek_İ_001",
+    "category": "yiyecek_icecek",
+    "letter": "İ",
+    "rule": "starts",
+    "clue": "Aydın'la özdeşleşen tatlı yaz meyvesi",
+    "answer": "incir",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_yiyecek_icecek_İ_002",
+    "category": "yiyecek_icecek",
+    "letter": "İ",
+    "rule": "starts",
+    "clue": "Tatlı ve helvada kullanılan ince buğday unu",
+    "answer": "irmik",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "tr_esya_İ_001",
+    "category": "esya",
+    "letter": "İ",
+    "rule": "starts",
+    "clue": "Dikiş dikmeye yarayan ucu sivri araç",
+    "answer": "iğne",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_esya_İ_002",
+    "category": "esya",
+    "letter": "İ",
+    "rule": "starts",
+    "clue": "Bir şeyi bağlamaya yarayan uzun bükümlü lif",
+    "answer": "ip",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_spor_İ_001",
+    "category": "spor",
+    "letter": "İ",
+    "rule": "starts",
+    "clue": "Çocukların ve boksörlerin yaptığı çeviklik egzersizi",
+    "answer": "ip atlama",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "tr_genel_kultur_İ_001",
+    "category": "genel_kultur",
+    "letter": "İ",
+    "rule": "starts",
+    "clue": "Bir bölgenin uzun yıllar süren hava koşulları",
+    "answer": "iklim",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "tr_genel_kultur_İ_002",
+    "category": "genel_kultur",
+    "letter": "İ",
+    "rule": "starts",
+    "clue": "Dünyayı birbirine bağlayan bilgisayar ağı",
+    "answer": "internet",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_hayvan_J_001",
+    "category": "hayvan",
+    "letter": "J",
+    "rule": "starts",
+    "clue": "Amerika'da yaşayan benekli büyük kedi",
+    "answer": "jaguar",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "tr_meslek_J_001",
+    "category": "meslek",
+    "letter": "J",
+    "rule": "starts",
+    "clue": "Yer bilimleriyle uğraşan bilim insanı",
+    "answer": "jeolog",
+    "accept": [],
+    "difficulty": 3
+  },
+  {
+    "id": "tr_sehir_J_001",
+    "category": "sehir",
+    "letter": "J",
+    "rule": "starts",
+    "clue": "Endonezya'nın başkenti",
+    "answer": "jakarta",
+    "accept": [],
+    "difficulty": 3
+  },
+  {
+    "id": "tr_yiyecek_icecek_J_001",
+    "category": "yiyecek_icecek",
+    "letter": "J",
+    "rule": "starts",
+    "clue": "Dilimlenmiş tuzlu et ürünü",
+    "answer": "jambon",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "tr_yiyecek_icecek_J_002",
+    "category": "yiyecek_icecek",
+    "letter": "J",
+    "rule": "starts",
+    "clue": "Meyve aromalı titrek tatlı",
+    "answer": "jöle",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_esya_J_001",
+    "category": "esya",
+    "letter": "J",
+    "rule": "starts",
+    "clue": "Tıraş olmakta kullanılan keskin bıçak",
+    "answer": "jilet",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_spor_J_001",
+    "category": "spor",
+    "letter": "J",
+    "rule": "starts",
+    "clue": "Japon kökenli savunma ve minder sporu",
+    "answer": "judo",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "tr_genel_kultur_J_001",
+    "category": "genel_kultur",
+    "letter": "J",
+    "rule": "starts",
+    "clue": "Güneş sisteminin en büyük gezegeni",
+    "answer": "jüpiter",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "tr_genel_kultur_J_002",
+    "category": "genel_kultur",
+    "letter": "J",
+    "rule": "starts",
+    "clue": "Doğan güneşin ülkesi olarak bilinen ada devleti",
+    "answer": "japonya",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "tr_hayvan_K_001",
+    "category": "hayvan",
+    "letter": "K",
+    "rule": "starts",
+    "clue": "Fare avlayan, miyavlayan evcil hayvan",
+    "answer": "kedi",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_hayvan_K_002",
+    "category": "hayvan",
+    "letter": "K",
+    "rule": "starts",
+    "clue": "İnsanın en sadık dostu sayılan evcil hayvan",
+    "answer": "köpek",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_hayvan_K_003",
+    "category": "hayvan",
+    "letter": "K",
+    "rule": "starts",
+    "clue": "Yükseklerde süzülen güçlü yırtıcı kuş",
+    "answer": "kartal",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_meslek_K_001",
+    "category": "meslek",
+    "letter": "K",
+    "rule": "starts",
+    "clue": "Et kesip satan esnaf",
+    "answer": "kasap",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_meslek_K_002",
+    "category": "meslek",
+    "letter": "K",
+    "rule": "starts",
+    "clue": "Gemi veya uçak yöneten kişi",
+    "answer": "kaptan",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_sehir_K_001",
+    "category": "sehir",
+    "letter": "K",
+    "rule": "starts",
+    "clue": "Yüzölçümü en büyük olan İç Anadolu ili",
+    "answer": "konya",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_sehir_K_002",
+    "category": "sehir",
+    "letter": "K",
+    "rule": "starts",
+    "clue": "Mantısı ve pastırmasıyla ünlü il",
+    "answer": "kayseri",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_yiyecek_icecek_K_001",
+    "category": "yiyecek_icecek",
+    "letter": "K",
+    "rule": "starts",
+    "clue": "Közde veya cezvede pişirilen koyu içecek",
+    "answer": "kahve",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_yiyecek_icecek_K_002",
+    "category": "yiyecek_icecek",
+    "letter": "K",
+    "rule": "starts",
+    "clue": "Dışı yeşil, içi kırmızı sulu yaz meyvesi",
+    "answer": "karpuz",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_esya_K_001",
+    "category": "esya",
+    "letter": "K",
+    "rule": "starts",
+    "clue": "Yazı yazmaya ve çizim yapmaya yarayan araç",
+    "answer": "kalem",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_esya_K_002",
+    "category": "esya",
+    "letter": "K",
+    "rule": "starts",
+    "clue": "Okumak için yazılmış sayfalar bütünü",
+    "answer": "kitap",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_spor_K_001",
+    "category": "spor",
+    "letter": "K",
+    "rule": "starts",
+    "clue": "El ve ayak tekniklerine dayalı uzak doğu sporu",
+    "answer": "karate",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_spor_K_002",
+    "category": "spor",
+    "letter": "K",
+    "rule": "starts",
+    "clue": "Kar üzerinde uzun tahtalarla kayma sporu",
+    "answer": "kayak",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_genel_kultur_K_001",
+    "category": "genel_kultur",
+    "letter": "K",
+    "rule": "starts",
+    "clue": "İçinde pek çok kitabın bulunduğu okuma yeri",
+    "answer": "kütüphane",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_genel_kultur_K_002",
+    "category": "genel_kultur",
+    "letter": "K",
+    "rule": "starts",
+    "clue": "Yeryüzündeki büyük kara parçası",
+    "answer": "kıta",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "tr_hayvan_L_001",
+    "category": "hayvan",
+    "letter": "L",
+    "rule": "starts",
+    "clue": "Uzun bacaklı, bacalara yuva yapan göçmen kuş",
+    "answer": "leylek",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_hayvan_L_002",
+    "category": "hayvan",
+    "letter": "L",
+    "rule": "starts",
+    "clue": "Güney Amerika'da yaşayan uzun boyunlu memeli",
+    "answer": "lama",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "tr_meslek_L_001",
+    "category": "meslek",
+    "letter": "L",
+    "rule": "starts",
+    "clue": "Taşıma ve depolama süreçlerini yöneten uzman",
+    "answer": "lojistikçi",
+    "accept": [],
+    "difficulty": 3
+  },
+  {
+    "id": "tr_sehir_L_001",
+    "category": "sehir",
+    "letter": "L",
+    "rule": "starts",
+    "clue": "İngiltere'nin başkenti",
+    "answer": "londra",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_yiyecek_icecek_L_001",
+    "category": "yiyecek_icecek",
+    "letter": "L",
+    "rule": "starts",
+    "clue": "Sarı renkli, ekşi narenciye",
+    "answer": "limon",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_yiyecek_icecek_L_002",
+    "category": "yiyecek_icecek",
+    "letter": "L",
+    "rule": "starts",
+    "clue": "İnce hamur üstünde kıymalı geleneksel yemek",
+    "answer": "lahmacun",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_esya_L_001",
+    "category": "esya",
+    "letter": "L",
+    "rule": "starts",
+    "clue": "Odayı aydınlatan elektrikli araç",
+    "answer": "lamba",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_esya_L_002",
+    "category": "esya",
+    "letter": "L",
+    "rule": "starts",
+    "clue": "Su doldurmaya yarayan geniş plastik kap",
+    "answer": "leğen",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_spor_L_001",
+    "category": "spor",
+    "letter": "L",
+    "rule": "starts",
+    "clue": "Fileli sopalarla oynanan hızlı takım sporu",
+    "answer": "lakros",
+    "accept": [],
+    "difficulty": 3
+  },
+  {
+    "id": "tr_genel_kultur_L_001",
+    "category": "genel_kultur",
+    "letter": "L",
+    "rule": "starts",
+    "clue": "Hollanda ve İstanbul ile özdeşleşen zarif çiçek",
+    "answer": "lale",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_genel_kultur_L_002",
+    "category": "genel_kultur",
+    "letter": "L",
+    "rule": "starts",
+    "clue": "Bilimsel deneylerin yapıldığı özel oda",
+    "answer": "laboratuvar",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "tr_hayvan_M_001",
+    "category": "hayvan",
+    "letter": "M",
+    "rule": "starts",
+    "clue": "Ağaçlarda zıplayan zeki memeli",
+    "answer": "maymun",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_hayvan_M_002",
+    "category": "hayvan",
+    "letter": "M",
+    "rule": "starts",
+    "clue": "Deniz kıyısında uçan beyaz kuş",
+    "answer": "martı",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_meslek_M_001",
+    "category": "meslek",
+    "letter": "M",
+    "rule": "starts",
+    "clue": "Ahşap işleyerek mobilya yapan usta",
+    "answer": "marangoz",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_meslek_M_002",
+    "category": "meslek",
+    "letter": "M",
+    "rule": "starts",
+    "clue": "Teknik tasarım ve hesap yapan uzman",
+    "answer": "mühendis",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_sehir_M_001",
+    "category": "sehir",
+    "letter": "M",
+    "rule": "starts",
+    "clue": "Taş evleriyle ünlü güneydoğu ili",
+    "answer": "mardin",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "tr_sehir_M_002",
+    "category": "sehir",
+    "letter": "M",
+    "rule": "starts",
+    "clue": "Tantunisi ve limanıyla ünlü Akdeniz ili",
+    "answer": "mersin",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_yiyecek_icecek_M_001",
+    "category": "yiyecek_icecek",
+    "letter": "M",
+    "rule": "starts",
+    "clue": "Üzerine yoğurt dökülen minik hamur yemeği",
+    "answer": "mantı",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_yiyecek_icecek_M_002",
+    "category": "yiyecek_icecek",
+    "letter": "M",
+    "rule": "starts",
+    "clue": "Sarı kabuklu, potasyum zengini tropikal meyve",
+    "answer": "muz",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_esya_M_001",
+    "category": "esya",
+    "letter": "M",
+    "rule": "starts",
+    "clue": "Yemek yenilen veya çalışılan ayaklı mobilya",
+    "answer": "masa",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_esya_M_002",
+    "category": "esya",
+    "letter": "M",
+    "rule": "starts",
+    "clue": "Kağıt ve kumaş kesmeye yarayan iki ağızlı araç",
+    "answer": "makas",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_spor_M_001",
+    "category": "spor",
+    "letter": "M",
+    "rule": "starts",
+    "clue": "Yaklaşık kırk iki kilometrelik uzun koşu yarışı",
+    "answer": "maraton",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "tr_genel_kultur_M_001",
+    "category": "genel_kultur",
+    "letter": "M",
+    "rule": "starts",
+    "clue": "Tarihi ve sanatsal eserlerin sergilendiği yer",
+    "answer": "müze",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_genel_kultur_M_002",
+    "category": "genel_kultur",
+    "letter": "M",
+    "rule": "starts",
+    "clue": "Kızıl gezegen olarak bilinen gezegen",
+    "answer": "mars",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_hayvan_N_001",
+    "category": "hayvan",
+    "letter": "N",
+    "rule": "starts",
+    "clue": "Sarmal kabuklu antik deniz canlısı",
+    "answer": "nautilus",
+    "accept": [],
+    "difficulty": 3
+  },
+  {
+    "id": "tr_meslek_N_001",
+    "category": "meslek",
+    "letter": "N",
+    "rule": "starts",
+    "clue": "Belgeleri resmi olarak onaylayan görevli",
+    "answer": "noter",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "tr_sehir_N_001",
+    "category": "sehir",
+    "letter": "N",
+    "rule": "starts",
+    "clue": "Kapadokya ve peribacalarının bulunduğu il",
+    "answer": "nevşehir",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_yiyecek_icecek_N_001",
+    "category": "yiyecek_icecek",
+    "letter": "N",
+    "rule": "starts",
+    "clue": "İçi kırmızı tanelerle dolu bereket meyvesi",
+    "answer": "nar",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_yiyecek_icecek_N_002",
+    "category": "yiyecek_icecek",
+    "letter": "N",
+    "rule": "starts",
+    "clue": "Ferahlık veren yeşil yapraklı bitki",
+    "answer": "nane",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_esya_N_001",
+    "category": "esya",
+    "letter": "N",
+    "rule": "starts",
+    "clue": "Kötü enerjiden koruduğuna inanılan mavi süs",
+    "answer": "nazarlık",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_genel_kultur_N_001",
+    "category": "genel_kultur",
+    "letter": "N",
+    "rule": "starts",
+    "clue": "Denize veya göle dökülen büyük akarsu",
+    "answer": "nehir",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_genel_kultur_N_002",
+    "category": "genel_kultur",
+    "letter": "N",
+    "rule": "starts",
+    "clue": "Müzik seslerini gösteren işaret",
+    "answer": "nota",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_hayvan_O_001",
+    "category": "hayvan",
+    "letter": "O",
+    "rule": "starts",
+    "clue": "Uzun kollu kızıl tüylü büyük maymun",
+    "answer": "orangutan",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "tr_meslek_O_001",
+    "category": "meslek",
+    "letter": "O",
+    "rule": "starts",
+    "clue": "Tiyatro veya sinemada rol yapan sanatçı",
+    "answer": "oyuncu",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_sehir_O_001",
+    "category": "sehir",
+    "letter": "O",
+    "rule": "starts",
+    "clue": "Fındığı ve boztepesiyle ünlü Karadeniz ili",
+    "answer": "ordu",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_yiyecek_icecek_O_001",
+    "category": "yiyecek_icecek",
+    "letter": "O",
+    "rule": "starts",
+    "clue": "Çırpılmış yumurtayla tavada yapılan kahvaltılık",
+    "answer": "omlet",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_esya_O_001",
+    "category": "esya",
+    "letter": "O",
+    "rule": "starts",
+    "clue": "Çok sayıda yolcu taşıyan büyük araç",
+    "answer": "otobüs",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_spor_O_001",
+    "category": "spor",
+    "letter": "O",
+    "rule": "starts",
+    "clue": "Yay ve okla hedef vurulan spor",
+    "answer": "okçuluk",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_genel_kultur_O_001",
+    "category": "genel_kultur",
+    "letter": "O",
+    "rule": "starts",
+    "clue": "Kıtaları ayıran dev tuzlu su kütlesi",
+    "answer": "okyanus",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_genel_kultur_O_002",
+    "category": "genel_kultur",
+    "letter": "O",
+    "rule": "starts",
+    "clue": "Çok sayıda ağacın doğal olarak bulunduğu alan",
+    "answer": "orman",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_hayvan_Ö_001",
+    "category": "hayvan",
+    "letter": "Ö",
+    "rule": "starts",
+    "clue": "Suda yüzen perdeli ayaklı kuş",
+    "answer": "ördek",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_hayvan_Ö_002",
+    "category": "hayvan",
+    "letter": "Ö",
+    "rule": "starts",
+    "clue": "Sekiz bacaklı ve ağ ören canlı",
+    "answer": "örümcek",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_meslek_Ö_001",
+    "category": "meslek",
+    "letter": "Ö",
+    "rule": "starts",
+    "clue": "Okulda ders anlatan kişi",
+    "answer": "öğretmen",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_yiyecek_icecek_Ö_001",
+    "category": "yiyecek_icecek",
+    "letter": "Ö",
+    "rule": "starts",
+    "clue": "Havuçlu ve etli geleneksel pilav çeşidi",
+    "answer": "özbek pilavı",
+    "accept": [],
+    "difficulty": 3
+  },
+  {
+    "id": "tr_esya_Ö_001",
+    "category": "esya",
+    "letter": "Ö",
+    "rule": "starts",
+    "clue": "Masa veya yatak üzerine serilen bez",
+    "answer": "örtü",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_genel_kultur_Ö_001",
+    "category": "genel_kultur",
+    "letter": "Ö",
+    "rule": "starts",
+    "clue": "Kısıtlama olmadan yaşama hakkı",
+    "answer": "özgürlük",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_genel_kultur_Ö_002",
+    "category": "genel_kultur",
+    "letter": "Ö",
+    "rule": "starts",
+    "clue": "Başarı karşılığında verilen armağan",
+    "answer": "ödül",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_hayvan_P_001",
+    "category": "hayvan",
+    "letter": "P",
+    "rule": "starts",
+    "clue": "Uçamayan ama harika yüzen siyah beyaz kuş",
+    "answer": "penguen",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_hayvan_P_002",
+    "category": "hayvan",
+    "letter": "P",
+    "rule": "starts",
+    "clue": "Konuşmayı taklit edebilen renkli kuş",
+    "answer": "papağan",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_meslek_P_001",
+    "category": "meslek",
+    "letter": "P",
+    "rule": "starts",
+    "clue": "Uçak kullanan görevli",
+    "answer": "pilot",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_meslek_P_002",
+    "category": "meslek",
+    "letter": "P",
+    "rule": "starts",
+    "clue": "Toplumun güvenliğini sağlayan görevli",
+    "answer": "polis",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_sehir_P_001",
+    "category": "sehir",
+    "letter": "P",
+    "rule": "starts",
+    "clue": "Eyfel Kulesi ile ünlü Fransa başkenti",
+    "answer": "paris",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_yiyecek_icecek_P_001",
+    "category": "yiyecek_icecek",
+    "letter": "P",
+    "rule": "starts",
+    "clue": "Pirinç veya bulgurla yapılan yaygın yemek",
+    "answer": "pilav",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_yiyecek_icecek_P_002",
+    "category": "yiyecek_icecek",
+    "letter": "P",
+    "rule": "starts",
+    "clue": "C vitamini deposu turuncu narenciye",
+    "answer": "portakal",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_esya_P_001",
+    "category": "esya",
+    "letter": "P",
+    "rule": "starts",
+    "clue": "Odaya ışık ve hava girmesini sağlayan açıklık",
+    "answer": "pencere",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_esya_P_002",
+    "category": "esya",
+    "letter": "P",
+    "rule": "starts",
+    "clue": "Kuzeyi göstererek yön bulmaya yarayan alet",
+    "answer": "pusula",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_spor_P_001",
+    "category": "spor",
+    "letter": "P",
+    "rule": "starts",
+    "clue": "Buzda veya tekerlek üzerinde kayma aracı ve sporu",
+    "answer": "paten",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_genel_kultur_P_001",
+    "category": "genel_kultur",
+    "letter": "P",
+    "rule": "starts",
+    "clue": "Mısır'daki dev üçgen taş yapılar",
+    "answer": "piramit",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_hayvan_R_001",
+    "category": "hayvan",
+    "letter": "R",
+    "rule": "starts",
+    "clue": "Göz çevresi maskeli gibi görünen sevimli memeli",
+    "answer": "rakun",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "tr_meslek_R_001",
+    "category": "meslek",
+    "letter": "R",
+    "rule": "starts",
+    "clue": "Fırça ve boyalarla tablo yapan sanatçı",
+    "answer": "ressam",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_sehir_R_001",
+    "category": "sehir",
+    "letter": "R",
+    "rule": "starts",
+    "clue": "Çayı ve yeşilliğiyle ünlü Karadeniz ili",
+    "answer": "rize",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_yiyecek_icecek_R_001",
+    "category": "yiyecek_icecek",
+    "letter": "R",
+    "rule": "starts",
+    "clue": "Meyve ve şekerle kaynatılarak yapılan kahvaltılık",
+    "answer": "reçel",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_esya_R_001",
+    "category": "esya",
+    "letter": "R",
+    "rule": "starts",
+    "clue": "Ses dalgalarıyla yayın yapan cihaz",
+    "answer": "radyo",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_spor_R_001",
+    "category": "spor",
+    "letter": "R",
+    "rule": "starts",
+    "clue": "Oval topla oynanan sert takım sporu",
+    "answer": "ragbi",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "tr_genel_kultur_R_001",
+    "category": "genel_kultur",
+    "letter": "R",
+    "rule": "starts",
+    "clue": "Havanın yüksekten alçak basınca doğru hareketi",
+    "answer": "rüzgar",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_genel_kultur_R_002",
+    "category": "genel_kultur",
+    "letter": "R",
+    "rule": "starts",
+    "clue": "Belirli işleri otomatik yapan makine",
+    "answer": "robot",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_hayvan_S_001",
+    "category": "hayvan",
+    "letter": "S",
+    "rule": "starts",
+    "clue": "Ceviz saklayan pofuduk kuyruklu kemirgen",
+    "answer": "sincap",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_hayvan_S_002",
+    "category": "hayvan",
+    "letter": "S",
+    "rule": "starts",
+    "clue": "Kabuğunu sırtında taşıyan yavaş canlı",
+    "answer": "salyangoz",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_meslek_S_001",
+    "category": "meslek",
+    "letter": "S",
+    "rule": "starts",
+    "clue": "Kamu adına dava açan hukukçu",
+    "answer": "savcı",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "tr_sehir_S_001",
+    "category": "sehir",
+    "letter": "S",
+    "rule": "starts",
+    "clue": "Karadeniz'in en büyük liman şehirlerinden biri",
+    "answer": "samsun",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_sehir_S_002",
+    "category": "sehir",
+    "letter": "S",
+    "rule": "starts",
+    "clue": "Tarihi kongresiyle ünlü İç Anadolu ili",
+    "answer": "sivas",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_yiyecek_icecek_S_001",
+    "category": "yiyecek_icecek",
+    "letter": "S",
+    "rule": "starts",
+    "clue": "Üzeri susamlı, halka biçimli hamur işi",
+    "answer": "simit",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_yiyecek_icecek_S_002",
+    "category": "yiyecek_icecek",
+    "letter": "S",
+    "rule": "starts",
+    "clue": "İnek veya keçiden elde edilen beyaz içecek",
+    "answer": "süt",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_esya_S_001",
+    "category": "esya",
+    "letter": "S",
+    "rule": "starts",
+    "clue": "Zamanı ölçmeye ve göstermeye yarayan araç",
+    "answer": "saat",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_esya_S_002",
+    "category": "esya",
+    "letter": "S",
+    "rule": "starts",
+    "clue": "Oturmak için kullanılan arkalıklı mobilya",
+    "answer": "sandalye",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_spor_S_001",
+    "category": "spor",
+    "letter": "S",
+    "rule": "starts",
+    "clue": "Dalgaların üstünde tahtayla kayma sporu",
+    "answer": "sörf",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "tr_genel_kultur_S_001",
+    "category": "genel_kultur",
+    "letter": "S",
+    "rule": "starts",
+    "clue": "Kelimelerin anlamlarını alfabetik açıklayan kitap",
+    "answer": "sözlük",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_genel_kultur_S_002",
+    "category": "genel_kultur",
+    "letter": "S",
+    "rule": "starts",
+    "clue": "Filmlerin izlendiği sanat ve salon",
+    "answer": "sinema",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_hayvan_Ş_001",
+    "category": "hayvan",
+    "letter": "Ş",
+    "rule": "starts",
+    "clue": "Keskin gözlü, hızlı yırtıcı kuş",
+    "answer": "şahin",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_hayvan_Ş_002",
+    "category": "hayvan",
+    "letter": "Ş",
+    "rule": "starts",
+    "clue": "İnsana en yakın zeki büyük maymun",
+    "answer": "şempanze",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "tr_meslek_Ş_001",
+    "category": "meslek",
+    "letter": "Ş",
+    "rule": "starts",
+    "clue": "Taşıt kullanan sürücü",
+    "answer": "şoför",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_sehir_Ş_001",
+    "category": "sehir",
+    "letter": "Ş",
+    "rule": "starts",
+    "clue": "Balıklıgöl ve Göbeklitepe ile ünlü il",
+    "answer": "şanlıurfa",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_yiyecek_icecek_Ş_001",
+    "category": "yiyecek_icecek",
+    "letter": "Ş",
+    "rule": "starts",
+    "clue": "Tüylü kabuklu, sulu yaz meyvesi",
+    "answer": "şeftali",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_yiyecek_icecek_Ş_002",
+    "category": "yiyecek_icecek",
+    "letter": "Ş",
+    "rule": "starts",
+    "clue": "Adana mutfağının ekşimsi kırmızı içeceği",
+    "answer": "şalgam",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "tr_esya_Ş_001",
+    "category": "esya",
+    "letter": "Ş",
+    "rule": "starts",
+    "clue": "Yağmurdan ve güneşten koruyan katlanır eşya",
+    "answer": "şemsiye",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_spor_Ş_001",
+    "category": "spor",
+    "letter": "Ş",
+    "rule": "starts",
+    "clue": "Bir yarışmada birinci olan kişi",
+    "answer": "şampiyon",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_genel_kultur_Ş_001",
+    "category": "genel_kultur",
+    "letter": "Ş",
+    "rule": "starts",
+    "clue": "Duyguların dizelerle anlatıldığı edebi tür",
+    "answer": "şiir",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_genel_kultur_Ş_002",
+    "category": "genel_kultur",
+    "letter": "Ş",
+    "rule": "starts",
+    "clue": "Yüksekten dökülen görkemli akarsu",
+    "answer": "şelale",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_hayvan_T_001",
+    "category": "hayvan",
+    "letter": "T",
+    "rule": "starts",
+    "clue": "Kurnazlığıyla bilinen kızıl tüylü hayvan",
+    "answer": "tilki",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_hayvan_T_002",
+    "category": "hayvan",
+    "letter": "T",
+    "rule": "starts",
+    "clue": "Uzun kulaklı, havuç seven hızlı hayvan",
+    "answer": "tavşan",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_hayvan_T_003",
+    "category": "hayvan",
+    "letter": "T",
+    "rule": "starts",
+    "clue": "Yumurta veren kümes hayvanı",
+    "answer": "tavuk",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_meslek_T_001",
+    "category": "meslek",
+    "letter": "T",
+    "rule": "starts",
+    "clue": "Kumaştan giysi diken veya onaran usta",
+    "answer": "terzi",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_meslek_T_002",
+    "category": "meslek",
+    "letter": "T",
+    "rule": "starts",
+    "clue": "Ticari taksi süren şoför",
+    "answer": "taksici",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_sehir_T_001",
+    "category": "sehir",
+    "letter": "T",
+    "rule": "starts",
+    "clue": "Sümela Manastırı ve hamsisiyle ünlü il",
+    "answer": "trabzon",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_sehir_T_002",
+    "category": "sehir",
+    "letter": "T",
+    "rule": "starts",
+    "clue": "Kebabı ve yaprağıyla tanınan Karadeniz ili",
+    "answer": "tokat",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "tr_yiyecek_icecek_T_001",
+    "category": "yiyecek_icecek",
+    "letter": "T",
+    "rule": "starts",
+    "clue": "Tuzlu veya sirkeli suda bekletilen sebze",
+    "answer": "turşu",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_yiyecek_icecek_T_002",
+    "category": "yiyecek_icecek",
+    "letter": "T",
+    "rule": "starts",
+    "clue": "Kışın içilen geleneksel kuru çorba",
+    "answer": "tarhana",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_esya_T_001",
+    "category": "esya",
+    "letter": "T",
+    "rule": "starts",
+    "clue": "Saçı düzeltmeye yarayan dişli araç",
+    "answer": "tarak",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_esya_T_002",
+    "category": "esya",
+    "letter": "T",
+    "rule": "starts",
+    "clue": "Yayınları görüntü ve sesle izleten cihaz",
+    "answer": "televizyon",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_spor_T_001",
+    "category": "spor",
+    "letter": "T",
+    "rule": "starts",
+    "clue": "Raket ve sarı topla oynanan kort sporu",
+    "answer": "tenis",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_genel_kultur_T_001",
+    "category": "genel_kultur",
+    "letter": "T",
+    "rule": "starts",
+    "clue": "Geçmiş olayları inceleyen bilim dalı",
+    "answer": "tarih",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_genel_kultur_T_002",
+    "category": "genel_kultur",
+    "letter": "T",
+    "rule": "starts",
+    "clue": "Uzak gök cisimlerini gözlemlemeye yarayan alet",
+    "answer": "teleskop",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "tr_hayvan_U_001",
+    "category": "hayvan",
+    "letter": "U",
+    "rule": "starts",
+    "clue": "Kırmızı kabuğunda siyah benekleri olan sevimli böcek",
+    "answer": "uğur böceği",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_meslek_U_001",
+    "category": "meslek",
+    "letter": "U",
+    "rule": "starts",
+    "clue": "Belirli bir alanda derin bilgi sahibi kişi",
+    "answer": "uzman",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "tr_sehir_U_001",
+    "category": "sehir",
+    "letter": "U",
+    "rule": "starts",
+    "clue": "Ege Bölgesi'nde denize kıyısı olmayan il",
+    "answer": "uşak",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "tr_yiyecek_icecek_U_001",
+    "category": "yiyecek_icecek",
+    "letter": "U",
+    "rule": "starts",
+    "clue": "Buğdayın öğütülmesiyle elde edilen beyaz toz",
+    "answer": "un",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_esya_U_001",
+    "category": "esya",
+    "letter": "U",
+    "rule": "starts",
+    "clue": "Gökyüzünde yolcu taşıyan kanatlı araç",
+    "answer": "uçak",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_spor_U_001",
+    "category": "spor",
+    "letter": "U",
+    "rule": "starts",
+    "clue": "Koşup kum havuzuna en uzağa atlama yarışı",
+    "answer": "uzun atlama",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "tr_genel_kultur_U_001",
+    "category": "genel_kultur",
+    "letter": "U",
+    "rule": "starts",
+    "clue": "Bir gezegenin çevresinde dönen cisim veya cihaz",
+    "answer": "uydu",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_genel_kultur_U_002",
+    "category": "genel_kultur",
+    "letter": "U",
+    "rule": "starts",
+    "clue": "Dünya atmosferinin dışındaki sonsuz boşluk",
+    "answer": "uzay",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_hayvan_Ü_001",
+    "category": "hayvan",
+    "letter": "Ü",
+    "rule": "starts",
+    "clue": "Kumruya benzeyen zarif göçmen kuş",
+    "answer": "üveyik",
+    "accept": [],
+    "difficulty": 3
+  },
+  {
+    "id": "tr_meslek_Ü_001",
+    "category": "meslek",
+    "letter": "Ü",
+    "rule": "starts",
+    "clue": "Tarım veya sanayide mal yetiştiren kişi",
+    "answer": "üretici",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "tr_sehir_Ü_001",
+    "category": "sehir",
+    "letter": "Ü",
+    "rule": "starts",
+    "clue": "Kapadokya'daki tarihi peri bacalı ilçe",
+    "answer": "ürgüp",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "tr_yiyecek_icecek_Ü_001",
+    "category": "yiyecek_icecek",
+    "letter": "Ü",
+    "rule": "starts",
+    "clue": "Salkım halinde yetişen tatlı meyve",
+    "answer": "üzüm",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_esya_Ü_001",
+    "category": "esya",
+    "letter": "Ü",
+    "rule": "starts",
+    "clue": "Kırışık giysileri sıcaklıkla düzelten cihaz",
+    "answer": "ütü",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_genel_kultur_Ü_001",
+    "category": "genel_kultur",
+    "letter": "Ü",
+    "rule": "starts",
+    "clue": "Yükseköğretim verilen eğitim kurumu",
+    "answer": "üniversite",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_genel_kultur_Ü_002",
+    "category": "genel_kultur",
+    "letter": "Ü",
+    "rule": "starts",
+    "clue": "Sınırları belli bağımsız devlet toprağı",
+    "answer": "ülke",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_hayvan_V_001",
+    "category": "hayvan",
+    "letter": "V",
+    "rule": "starts",
+    "clue": "Kulakları püsküllü yırtıcı orman kedisi",
+    "answer": "vaşak",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "tr_meslek_V_001",
+    "category": "meslek",
+    "letter": "V",
+    "rule": "starts",
+    "clue": "Hayvanların sağlığıyla ilgilenen doktor",
+    "answer": "veteriner",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_sehir_V_001",
+    "category": "sehir",
+    "letter": "V",
+    "rule": "starts",
+    "clue": "Gölü ve kedisiyle ünlü doğu ili",
+    "answer": "van",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_yiyecek_icecek_V_001",
+    "category": "yiyecek_icecek",
+    "letter": "V",
+    "rule": "starts",
+    "clue": "Kirazdan daha ekşi koyu kırmızı meyve",
+    "answer": "vişne",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_esya_V_001",
+    "category": "esya",
+    "letter": "V",
+    "rule": "starts",
+    "clue": "İçine çiçek konulan süs kabı",
+    "answer": "vazo",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_spor_V_001",
+    "category": "spor",
+    "letter": "V",
+    "rule": "starts",
+    "clue": "File üzerinden elle oynanan takım sporu",
+    "answer": "voleybol",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_genel_kultur_V_001",
+    "category": "genel_kultur",
+    "letter": "V",
+    "rule": "starts",
+    "clue": "İki dağ arasındaki uzun çukur alan",
+    "answer": "vadi",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "tr_genel_kultur_V_002",
+    "category": "genel_kultur",
+    "letter": "V",
+    "rule": "starts",
+    "clue": "Lav püskürten yanardağ",
+    "answer": "volkan",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_hayvan_Y_001",
+    "category": "hayvan",
+    "letter": "Y",
+    "rule": "starts",
+    "clue": "İnsanlara dost, çok zeki deniz memelisi",
+    "answer": "yunus",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_hayvan_Y_002",
+    "category": "hayvan",
+    "letter": "Y",
+    "rule": "starts",
+    "clue": "Ayaksız sürünen uzun hayvan",
+    "answer": "yılan",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_meslek_Y_001",
+    "category": "meslek",
+    "letter": "Y",
+    "rule": "starts",
+    "clue": "Kitap veya hikaye yazan sanatçı",
+    "answer": "yazar",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_sehir_Y_001",
+    "category": "sehir",
+    "letter": "Y",
+    "rule": "starts",
+    "clue": "Marmara'da kaplıcalarıyla ünlü küçük il",
+    "answer": "yalova",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "tr_yiyecek_icecek_Y_001",
+    "category": "yiyecek_icecek",
+    "letter": "Y",
+    "rule": "starts",
+    "clue": "Sütten mayalanan ferah beyaz yiyecek",
+    "answer": "yoğurt",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_yiyecek_icecek_Y_002",
+    "category": "yiyecek_icecek",
+    "letter": "Y",
+    "rule": "starts",
+    "clue": "Kahvaltının vazgeçilmez protein kaynağı",
+    "answer": "yumurta",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_esya_Y_001",
+    "category": "esya",
+    "letter": "Y",
+    "rule": "starts",
+    "clue": "Uyurken başımızın altına koyduğumuz yumuşak eşya",
+    "answer": "yastık",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_spor_Y_001",
+    "category": "spor",
+    "letter": "Y",
+    "rule": "starts",
+    "clue": "Suda ilerlemeye dayalı tam vücut sporu",
+    "answer": "yüzme",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_genel_kultur_Y_001",
+    "category": "genel_kultur",
+    "letter": "Y",
+    "rule": "starts",
+    "clue": "Gökyüzünde gece parlayan ışık kaynağı gök cismi",
+    "answer": "yıldız",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_genel_kultur_Y_002",
+    "category": "genel_kultur",
+    "letter": "Y",
+    "rule": "starts",
+    "clue": "Üç tarafı sularla çevrili kara parçası",
+    "answer": "yarımada",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "tr_hayvan_Z_001",
+    "category": "hayvan",
+    "letter": "Z",
+    "rule": "starts",
+    "clue": "Dünyanın en uzun boyunlu kara hayvanı",
+    "answer": "zürafa",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_hayvan_Z_002",
+    "category": "hayvan",
+    "letter": "Z",
+    "rule": "starts",
+    "clue": "Siyah beyaz çizgili Afrika atı",
+    "answer": "zebra",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_meslek_Z_001",
+    "category": "meslek",
+    "letter": "Z",
+    "rule": "starts",
+    "clue": "Belediye düzenini denetleyen görevli",
+    "answer": "zabıta",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "tr_sehir_Z_001",
+    "category": "sehir",
+    "letter": "Z",
+    "rule": "starts",
+    "clue": "Taş kömürü madeniyle bilinen Karadeniz ili",
+    "answer": "zonguldak",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "tr_yiyecek_icecek_Z_001",
+    "category": "yiyecek_icecek",
+    "letter": "Z",
+    "rule": "starts",
+    "clue": "Ege kahvaltılarının vazgeçilmez küçük meyvesi",
+    "answer": "zeytin",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_esya_Z_001",
+    "category": "esya",
+    "letter": "Z",
+    "rule": "starts",
+    "clue": "Kapı veya okul saatinde çalan sesli araç",
+    "answer": "zil",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_spor_Z_001",
+    "category": "spor",
+    "letter": "Z",
+    "rule": "starts",
+    "clue": "Yerden yükselerek havaya sıçrama hareketi",
+    "answer": "zıplama",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_genel_kultur_Z_001",
+    "category": "genel_kultur",
+    "letter": "Z",
+    "rule": "starts",
+    "clue": "Geçmiş, şimdi ve geleceği kapsayan akış",
+    "answer": "zaman",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "tr_genel_kultur_Z_002",
+    "category": "genel_kultur",
+    "letter": "Z",
+    "rule": "starts",
+    "clue": "Parlak yeşil renkli değerli taş",
+    "answer": "zümrüt",
+    "accept": [],
+    "difficulty": 2
+  }
+]

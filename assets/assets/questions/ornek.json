@@ -1,0 +1,202 @@
+[
+  {
+    "id": "hayvan_A_001",
+    "category": "hayvan",
+    "letter": "A",
+    "rule": "starts",
+    "clue": "Ormanların kralı olarak bilinen yırtıcı",
+    "answer": "aslan",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "hayvan_B_001",
+    "category": "hayvan",
+    "letter": "B",
+    "rule": "starts",
+    "clue": "Denizde yaşayan en büyük memeli",
+    "answer": "balina",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "hayvan_C_001",
+    "category": "hayvan",
+    "letter": "C",
+    "rule": "starts",
+    "clue": "Yumurtadan yeni çıkmış küçük kümes hayvanı",
+    "answer": "civciv",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "hayvan_C_002",
+    "category": "hayvan",
+    "letter": "Ç",
+    "rule": "starts",
+    "clue": "Dünyanın en hızlı koşan kara hayvanı",
+    "answer": "çita",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "hayvan_D_001",
+    "category": "hayvan",
+    "letter": "D",
+    "rule": "starts",
+    "clue": "Çölde yolculuklarda kullanılan, hörgüçlü evcil hayvan",
+    "answer": "deve",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "hayvan_E_001",
+    "category": "hayvan",
+    "letter": "E",
+    "rule": "starts",
+    "clue": "Yük taşımak için kullanılan, uzun kulaklı evcil hayvan",
+    "answer": "eşek",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "hayvan_F_001",
+    "category": "hayvan",
+    "letter": "F",
+    "rule": "starts",
+    "clue": "Hortumu ve büyük kulaklarıyla tanınan en büyük kara memelisi",
+    "answer": "fil",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "hayvan_G_001",
+    "category": "hayvan",
+    "letter": "G",
+    "rule": "starts",
+    "clue": "Barışın simgesi olan, mektup taşımasıyla bilinen kuş",
+    "answer": "güvercin",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "hayvan_G_002",
+    "category": "hayvan",
+    "letter": "Ğ",
+    "rule": "contains",
+    "clue": "Dövüşlerde boy gösteren iri, boynuzlu erkek sığır",
+    "answer": "boğa",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "hayvan_H_001",
+    "category": "hayvan",
+    "letter": "H",
+    "rule": "starts",
+    "clue": "Ötüşüyle sabahı haber veren kümes hayvanı",
+    "answer": "horoz",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "hayvan_I_001",
+    "category": "hayvan",
+    "letter": "I",
+    "rule": "starts",
+    "clue": "Deniz tabanında yaşayan, kıskaçlı kabuklu canlı",
+    "answer": "ıstakoz",
+    "accept": [],
+    "difficulty": 3
+  },
+  {
+    "id": "hayvan_I_002",
+    "category": "hayvan",
+    "letter": "İ",
+    "rule": "starts",
+    "clue": "Sütü ve eti için beslenen evcil hayvan",
+    "answer": "inek",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "hayvan_K_001",
+    "category": "hayvan",
+    "letter": "K",
+    "rule": "starts",
+    "clue": "Fare avlayan, miyavlayan evcil hayvan",
+    "answer": "kedi",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "meslek_M_001",
+    "category": "meslek",
+    "letter": "M",
+    "rule": "starts",
+    "clue": "Ahşap işleyerek mobilya yapan usta",
+    "answer": "marangoz",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "meslek_O_001",
+    "category": "meslek",
+    "letter": "Ö",
+    "rule": "starts",
+    "clue": "Okulda ders anlatan kişi",
+    "answer": "öğretmen",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "spor_S_001",
+    "category": "spor",
+    "letter": "Ş",
+    "rule": "starts",
+    "clue": "Bir yarışmada birinci olan kişi",
+    "answer": "şampiyon",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "yiyecek_icecek_S_001",
+    "category": "yiyecek_icecek",
+    "letter": "S",
+    "rule": "starts",
+    "clue": "Üzeri susamlı, halka biçimli hamur işi",
+    "answer": "simit",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "esya_T_001",
+    "category": "esya",
+    "letter": "T",
+    "rule": "starts",
+    "clue": "Saçı düzeltmeye yarayan dişli araç",
+    "answer": "tarak",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "sehir_U_001",
+    "category": "sehir",
+    "letter": "U",
+    "rule": "starts",
+    "clue": "Ege Bölgesi'nde yer alan, denize kıyısı olmayan il",
+    "answer": "uşak",
+    "accept": [],
+    "difficulty": 3
+  },
+  {
+    "id": "genel_kultur_Y_001",
+    "category": "genel_kultur",
+    "letter": "Y",
+    "rule": "starts",
+    "clue": "Gökyüzünde gece parlayan gök cismi",
+    "answer": "yıldız",
+    "accept": [],
+    "difficulty": 1
+  }
+]

@@ -1,0 +1,1932 @@
+[
+  {
+    "id": "en_hayvan_A_001",
+    "category": "hayvan",
+    "letter": "A",
+    "rule": "starts",
+    "clue": "Tiny insect that lives in underground colonies",
+    "answer": "ant",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_hayvan_A_002",
+    "category": "hayvan",
+    "letter": "A",
+    "rule": "starts",
+    "clue": "Large reptile found in swamps and rivers",
+    "answer": "alligator",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "en_meslek_A_001",
+    "category": "meslek",
+    "letter": "A",
+    "rule": "starts",
+    "clue": "Person who designs buildings",
+    "answer": "architect",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "en_sehir_A_001",
+    "category": "sehir",
+    "letter": "A",
+    "rule": "starts",
+    "clue": "Historic capital city of Greece",
+    "answer": "athens",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "en_yiyecek_icecek_A_001",
+    "category": "yiyecek_icecek",
+    "letter": "A",
+    "rule": "starts",
+    "clue": "Crisp red or green orchard fruit",
+    "answer": "apple",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_esya_A_001",
+    "category": "esya",
+    "letter": "A",
+    "rule": "starts",
+    "clue": "Heavy metal hook that holds a ship in place",
+    "answer": "anchor",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "en_spor_A_001",
+    "category": "spor",
+    "letter": "A",
+    "rule": "starts",
+    "clue": "Sport of shooting arrows with a bow",
+    "answer": "archery",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "en_genel_kultur_A_001",
+    "category": "genel_kultur",
+    "letter": "A",
+    "rule": "starts",
+    "clue": "A book of maps",
+    "answer": "atlas",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_hayvan_B_001",
+    "category": "hayvan",
+    "letter": "B",
+    "rule": "starts",
+    "clue": "Large furry mammal that hibernates in winter",
+    "answer": "bear",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_hayvan_B_002",
+    "category": "hayvan",
+    "letter": "B",
+    "rule": "starts",
+    "clue": "Colorful winged insect born from a caterpillar",
+    "answer": "butterfly",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_meslek_B_001",
+    "category": "meslek",
+    "letter": "B",
+    "rule": "starts",
+    "clue": "Person who makes bread and pastries",
+    "answer": "baker",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_sehir_B_001",
+    "category": "sehir",
+    "letter": "B",
+    "rule": "starts",
+    "clue": "Capital city of Germany",
+    "answer": "berlin",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_yiyecek_icecek_B_001",
+    "category": "yiyecek_icecek",
+    "letter": "B",
+    "rule": "starts",
+    "clue": "Curved yellow tropical fruit",
+    "answer": "banana",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_esya_B_001",
+    "category": "esya",
+    "letter": "B",
+    "rule": "starts",
+    "clue": "Bound pages filled with writing",
+    "answer": "book",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_spor_B_001",
+    "category": "spor",
+    "letter": "B",
+    "rule": "starts",
+    "clue": "Bat-and-ball sport with four bases",
+    "answer": "baseball",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_genel_kultur_B_001",
+    "category": "genel_kultur",
+    "letter": "B",
+    "rule": "starts",
+    "clue": "Structure built to cross over water or roads",
+    "answer": "bridge",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_hayvan_C_001",
+    "category": "hayvan",
+    "letter": "C",
+    "rule": "starts",
+    "clue": "Small furry pet that purrs and meows",
+    "answer": "cat",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_hayvan_C_002",
+    "category": "hayvan",
+    "letter": "C",
+    "rule": "starts",
+    "clue": "Fastest land animal on Earth",
+    "answer": "cheetah",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_meslek_C_001",
+    "category": "meslek",
+    "letter": "C",
+    "rule": "starts",
+    "clue": "Professional cook in a restaurant",
+    "answer": "chef",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_sehir_C_001",
+    "category": "sehir",
+    "letter": "C",
+    "rule": "starts",
+    "clue": "Capital city of Egypt near the pyramids",
+    "answer": "cairo",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "en_yiyecek_icecek_C_001",
+    "category": "yiyecek_icecek",
+    "letter": "C",
+    "rule": "starts",
+    "clue": "Dairy food made from milk",
+    "answer": "cheese",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_esya_C_001",
+    "category": "esya",
+    "letter": "C",
+    "rule": "starts",
+    "clue": "Piece of furniture made for sitting",
+    "answer": "chair",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_spor_C_001",
+    "category": "spor",
+    "letter": "C",
+    "rule": "starts",
+    "clue": "Sport of riding bicycles",
+    "answer": "cycling",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_genel_kultur_C_001",
+    "category": "genel_kultur",
+    "letter": "C",
+    "rule": "starts",
+    "clue": "Tool used to find north",
+    "answer": "compass",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_hayvan_D_001",
+    "category": "hayvan",
+    "letter": "D",
+    "rule": "starts",
+    "clue": "Intelligent marine mammal loved by sailors",
+    "answer": "dolphin",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_hayvan_D_002",
+    "category": "hayvan",
+    "letter": "D",
+    "rule": "starts",
+    "clue": "Loyal four-legged household pet",
+    "answer": "dog",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_meslek_D_001",
+    "category": "meslek",
+    "letter": "D",
+    "rule": "starts",
+    "clue": "Medical professional who treats patients",
+    "answer": "doctor",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_sehir_D_001",
+    "category": "sehir",
+    "letter": "D",
+    "rule": "starts",
+    "clue": "Capital city of Ireland",
+    "answer": "dublin",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "en_yiyecek_icecek_D_001",
+    "category": "yiyecek_icecek",
+    "letter": "D",
+    "rule": "starts",
+    "clue": "Sweet ring-shaped fried pastry",
+    "answer": "donut",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_esya_D_001",
+    "category": "esya",
+    "letter": "D",
+    "rule": "starts",
+    "clue": "Table used for writing or working",
+    "answer": "desk",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_spor_D_001",
+    "category": "spor",
+    "letter": "D",
+    "rule": "starts",
+    "clue": "Sport of jumping or swimming deep underwater",
+    "answer": "diving",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "en_genel_kultur_D_001",
+    "category": "genel_kultur",
+    "letter": "D",
+    "rule": "starts",
+    "clue": "Very dry sandy region with little rain",
+    "answer": "desert",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_hayvan_E_001",
+    "category": "hayvan",
+    "letter": "E",
+    "rule": "starts",
+    "clue": "Largest land mammal with a long trunk",
+    "answer": "elephant",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_hayvan_E_002",
+    "category": "hayvan",
+    "letter": "E",
+    "rule": "starts",
+    "clue": "Powerful bird of prey with sharp vision",
+    "answer": "eagle",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_meslek_E_001",
+    "category": "meslek",
+    "letter": "E",
+    "rule": "starts",
+    "clue": "Specialist who designs machines or systems",
+    "answer": "engineer",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_sehir_E_001",
+    "category": "sehir",
+    "letter": "E",
+    "rule": "starts",
+    "clue": "Historic capital of Scotland",
+    "answer": "edinburgh",
+    "accept": [],
+    "difficulty": 3
+  },
+  {
+    "id": "en_yiyecek_icecek_E_001",
+    "category": "yiyecek_icecek",
+    "letter": "E",
+    "rule": "starts",
+    "clue": "Breakfast food laid by hens",
+    "answer": "egg",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_esya_E_001",
+    "category": "esya",
+    "letter": "E",
+    "rule": "starts",
+    "clue": "Small rubber tool that removes pencil marks",
+    "answer": "eraser",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_spor_E_001",
+    "category": "spor",
+    "letter": "E",
+    "rule": "starts",
+    "clue": "Sport involving horseback riding",
+    "answer": "equestrian",
+    "accept": [],
+    "difficulty": 3
+  },
+  {
+    "id": "en_genel_kultur_E_001",
+    "category": "genel_kultur",
+    "letter": "E",
+    "rule": "starts",
+    "clue": "The planet we live on",
+    "answer": "earth",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_hayvan_F_001",
+    "category": "hayvan",
+    "letter": "F",
+    "rule": "starts",
+    "clue": "Clever wild animal with a bushy tail",
+    "answer": "fox",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_hayvan_F_002",
+    "category": "hayvan",
+    "letter": "F",
+    "rule": "starts",
+    "clue": "Green amphibian that jumps and croaks",
+    "answer": "frog",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_meslek_F_001",
+    "category": "meslek",
+    "letter": "F",
+    "rule": "starts",
+    "clue": "Person who grows crops and raises animals",
+    "answer": "farmer",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_sehir_F_001",
+    "category": "sehir",
+    "letter": "F",
+    "rule": "starts",
+    "clue": "Renaissance art city in Italy",
+    "answer": "florence",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "en_yiyecek_icecek_F_001",
+    "category": "yiyecek_icecek",
+    "letter": "F",
+    "rule": "starts",
+    "clue": "Seafood cooked from rivers or oceans",
+    "answer": "fish",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_esya_F_001",
+    "category": "esya",
+    "letter": "F",
+    "rule": "starts",
+    "clue": "Utensil with prongs used for eating",
+    "answer": "fork",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_spor_F_001",
+    "category": "spor",
+    "letter": "F",
+    "rule": "starts",
+    "clue": "World's most popular eleven-a-side ball game",
+    "answer": "football",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_genel_kultur_F_001",
+    "category": "genel_kultur",
+    "letter": "F",
+    "rule": "starts",
+    "clue": "Large area covered with trees",
+    "answer": "forest",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_hayvan_G_001",
+    "category": "hayvan",
+    "letter": "G",
+    "rule": "starts",
+    "clue": "Tallest land animal with a very long neck",
+    "answer": "giraffe",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_hayvan_G_002",
+    "category": "hayvan",
+    "letter": "G",
+    "rule": "starts",
+    "clue": "Powerful great ape from central Africa",
+    "answer": "gorilla",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "en_meslek_G_001",
+    "category": "meslek",
+    "letter": "G",
+    "rule": "starts",
+    "clue": "Person who tends flowers and plants",
+    "answer": "gardener",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_sehir_G_001",
+    "category": "sehir",
+    "letter": "G",
+    "rule": "starts",
+    "clue": "Swiss city known for diplomacy and watches",
+    "answer": "geneva",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "en_yiyecek_icecek_G_001",
+    "category": "yiyecek_icecek",
+    "letter": "G",
+    "rule": "starts",
+    "clue": "Small round fruit growing in bunches",
+    "answer": "grape",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_esya_G_001",
+    "category": "esya",
+    "letter": "G",
+    "rule": "starts",
+    "clue": "Popular six-string musical instrument",
+    "answer": "guitar",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_spor_G_001",
+    "category": "spor",
+    "letter": "G",
+    "rule": "starts",
+    "clue": "Sport where players hit a small ball into holes",
+    "answer": "golf",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_genel_kultur_G_001",
+    "category": "genel_kultur",
+    "letter": "G",
+    "rule": "starts",
+    "clue": "Massive system of billions of stars",
+    "answer": "galaxy",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "en_hayvan_H_001",
+    "category": "hayvan",
+    "letter": "H",
+    "rule": "starts",
+    "clue": "Fast hoofed animal used for riding",
+    "answer": "horse",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_hayvan_H_002",
+    "category": "hayvan",
+    "letter": "H",
+    "rule": "starts",
+    "clue": "Small spiny mammal that rolls into a ball",
+    "answer": "hedgehog",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "en_meslek_H_001",
+    "category": "meslek",
+    "letter": "H",
+    "rule": "starts",
+    "clue": "Person who cuts and styles hair",
+    "answer": "hairdresser",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_sehir_H_001",
+    "category": "sehir",
+    "letter": "H",
+    "rule": "starts",
+    "clue": "Capital city of Finland",
+    "answer": "helsinki",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "en_yiyecek_icecek_H_001",
+    "category": "yiyecek_icecek",
+    "letter": "H",
+    "rule": "starts",
+    "clue": "Sweet golden liquid made by bees",
+    "answer": "honey",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_esya_H_001",
+    "category": "esya",
+    "letter": "H",
+    "rule": "starts",
+    "clue": "Tool used to drive nails into wood",
+    "answer": "hammer",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_spor_H_001",
+    "category": "spor",
+    "letter": "H",
+    "rule": "starts",
+    "clue": "Fast sport played with curved sticks",
+    "answer": "hockey",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_genel_kultur_H_001",
+    "category": "genel_kultur",
+    "letter": "H",
+    "rule": "starts",
+    "clue": "Line where the sky appears to meet the earth",
+    "answer": "horizon",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "en_hayvan_I_001",
+    "category": "hayvan",
+    "letter": "I",
+    "rule": "starts",
+    "clue": "Green tropical lizard that climbs trees",
+    "answer": "iguana",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "en_meslek_I_001",
+    "category": "meslek",
+    "letter": "I",
+    "rule": "starts",
+    "clue": "Person who creates new devices",
+    "answer": "inventor",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "en_sehir_I_001",
+    "category": "sehir",
+    "letter": "I",
+    "rule": "starts",
+    "clue": "Turkish metropolis spanning two continents",
+    "answer": "istanbul",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_yiyecek_icecek_I_001",
+    "category": "yiyecek_icecek",
+    "letter": "I",
+    "rule": "starts",
+    "clue": "Frozen sweet dessert made with cream",
+    "answer": "ice cream",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_esya_I_001",
+    "category": "esya",
+    "letter": "I",
+    "rule": "starts",
+    "clue": "Heated appliance used to smooth clothes",
+    "answer": "iron",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_spor_I_001",
+    "category": "spor",
+    "letter": "I",
+    "rule": "starts",
+    "clue": "Gliding across frozen water on blades",
+    "answer": "ice skating",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_genel_kultur_I_001",
+    "category": "genel_kultur",
+    "letter": "I",
+    "rule": "starts",
+    "clue": "Piece of land surrounded by water",
+    "answer": "island",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_hayvan_J_001",
+    "category": "hayvan",
+    "letter": "J",
+    "rule": "starts",
+    "clue": "Soft sea creature with trailing tentacles",
+    "answer": "jellyfish",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_meslek_J_001",
+    "category": "meslek",
+    "letter": "J",
+    "rule": "starts",
+    "clue": "Official who presides over a courtroom",
+    "answer": "judge",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_sehir_J_001",
+    "category": "sehir",
+    "letter": "J",
+    "rule": "starts",
+    "clue": "Capital city of Indonesia",
+    "answer": "jakarta",
+    "accept": [],
+    "difficulty": 3
+  },
+  {
+    "id": "en_yiyecek_icecek_J_001",
+    "category": "yiyecek_icecek",
+    "letter": "J",
+    "rule": "starts",
+    "clue": "Sweet fruit spread eaten on toast",
+    "answer": "jam",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_esya_J_001",
+    "category": "esya",
+    "letter": "J",
+    "rule": "starts",
+    "clue": "Warm outer piece of clothing",
+    "answer": "jacket",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_spor_J_001",
+    "category": "spor",
+    "letter": "J",
+    "rule": "starts",
+    "clue": "Japanese martial art based on throws",
+    "answer": "judo",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "en_genel_kultur_J_001",
+    "category": "genel_kultur",
+    "letter": "J",
+    "rule": "starts",
+    "clue": "Largest planet in our solar system",
+    "answer": "jupiter",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "en_hayvan_K_001",
+    "category": "hayvan",
+    "letter": "K",
+    "rule": "starts",
+    "clue": "Australian mammal that carries young in a pouch",
+    "answer": "kangaroo",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_meslek_K_001",
+    "category": "meslek",
+    "letter": "K",
+    "rule": "starts",
+    "clue": "Armored medieval warrior",
+    "answer": "knight",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "en_sehir_K_001",
+    "category": "sehir",
+    "letter": "K",
+    "rule": "starts",
+    "clue": "Historic Japanese city famous for temples",
+    "answer": "kyoto",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "en_yiyecek_icecek_K_001",
+    "category": "yiyecek_icecek",
+    "letter": "K",
+    "rule": "starts",
+    "clue": "Fuzzy brown fruit with bright green flesh",
+    "answer": "kiwi",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_esya_K_001",
+    "category": "esya",
+    "letter": "K",
+    "rule": "starts",
+    "clue": "Small metal tool that opens a lock",
+    "answer": "key",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_spor_K_001",
+    "category": "spor",
+    "letter": "K",
+    "rule": "starts",
+    "clue": "Martial art using punches and kicks",
+    "answer": "karate",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_genel_kultur_K_001",
+    "category": "genel_kultur",
+    "letter": "K",
+    "rule": "starts",
+    "clue": "Country ruled by a king or queen",
+    "answer": "kingdom",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_hayvan_L_001",
+    "category": "hayvan",
+    "letter": "L",
+    "rule": "starts",
+    "clue": "Big cat known as the king of the jungle",
+    "answer": "lion",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_meslek_L_001",
+    "category": "meslek",
+    "letter": "L",
+    "rule": "starts",
+    "clue": "Legal expert who advises and defends clients",
+    "answer": "lawyer",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_sehir_L_001",
+    "category": "sehir",
+    "letter": "L",
+    "rule": "starts",
+    "clue": "Capital city of the United Kingdom",
+    "answer": "london",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_yiyecek_icecek_L_001",
+    "category": "yiyecek_icecek",
+    "letter": "L",
+    "rule": "starts",
+    "clue": "Sour bright yellow citrus fruit",
+    "answer": "lemon",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_esya_L_001",
+    "category": "esya",
+    "letter": "L",
+    "rule": "starts",
+    "clue": "Light fixture used on a desk or bedside",
+    "answer": "lamp",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_spor_L_001",
+    "category": "spor",
+    "letter": "L",
+    "rule": "starts",
+    "clue": "Team sport played with netted sticks",
+    "answer": "lacrosse",
+    "accept": [],
+    "difficulty": 3
+  },
+  {
+    "id": "en_genel_kultur_L_001",
+    "category": "genel_kultur",
+    "letter": "L",
+    "rule": "starts",
+    "clue": "Place filled with books to borrow and read",
+    "answer": "library",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_hayvan_M_001",
+    "category": "hayvan",
+    "letter": "M",
+    "rule": "starts",
+    "clue": "Playful mammal that swings through trees",
+    "answer": "monkey",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_meslek_M_001",
+    "category": "meslek",
+    "letter": "M",
+    "rule": "starts",
+    "clue": "Person who plays an instrument or sings",
+    "answer": "musician",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_sehir_M_001",
+    "category": "sehir",
+    "letter": "M",
+    "rule": "starts",
+    "clue": "Capital city of Spain",
+    "answer": "madrid",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_yiyecek_icecek_M_001",
+    "category": "yiyecek_icecek",
+    "letter": "M",
+    "rule": "starts",
+    "clue": "Sweet juicy orange tropical fruit",
+    "answer": "mango",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_esya_M_001",
+    "category": "esya",
+    "letter": "M",
+    "rule": "starts",
+    "clue": "Glass surface that reflects your image",
+    "answer": "mirror",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_spor_M_001",
+    "category": "spor",
+    "letter": "M",
+    "rule": "starts",
+    "clue": "Long-distance race over 42 kilometers",
+    "answer": "marathon",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "en_genel_kultur_M_001",
+    "category": "genel_kultur",
+    "letter": "M",
+    "rule": "starts",
+    "clue": "Earth's natural satellite in the night sky",
+    "answer": "moon",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_hayvan_N_001",
+    "category": "hayvan",
+    "letter": "N",
+    "rule": "starts",
+    "clue": "Arctic whale with a long spiral tusk",
+    "answer": "narwhal",
+    "accept": [],
+    "difficulty": 3
+  },
+  {
+    "id": "en_meslek_N_001",
+    "category": "meslek",
+    "letter": "N",
+    "rule": "starts",
+    "clue": "Healthcare worker who cares for patients",
+    "answer": "nurse",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_sehir_N_001",
+    "category": "sehir",
+    "letter": "N",
+    "rule": "starts",
+    "clue": "Capital city of Kenya",
+    "answer": "nairobi",
+    "accept": [],
+    "difficulty": 3
+  },
+  {
+    "id": "en_yiyecek_icecek_N_001",
+    "category": "yiyecek_icecek",
+    "letter": "N",
+    "rule": "starts",
+    "clue": "Thin strips of dough served in soup",
+    "answer": "noodles",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_esya_N_001",
+    "category": "esya",
+    "letter": "N",
+    "rule": "starts",
+    "clue": "Thin pointed tool used for sewing",
+    "answer": "needle",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_spor_N_001",
+    "category": "spor",
+    "letter": "N",
+    "rule": "starts",
+    "clue": "Fast ball game similar to basketball",
+    "answer": "netball",
+    "accept": [],
+    "difficulty": 3
+  },
+  {
+    "id": "en_genel_kultur_N_001",
+    "category": "genel_kultur",
+    "letter": "N",
+    "rule": "starts",
+    "clue": "Plants, animals, and landscapes of Earth",
+    "answer": "nature",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_hayvan_O_001",
+    "category": "hayvan",
+    "letter": "O",
+    "rule": "starts",
+    "clue": "Smart sea animal with eight arms",
+    "answer": "octopus",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_hayvan_O_002",
+    "category": "hayvan",
+    "letter": "O",
+    "rule": "starts",
+    "clue": "Nocturnal bird known for hooting",
+    "answer": "owl",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_meslek_O_001",
+    "category": "meslek",
+    "letter": "O",
+    "rule": "starts",
+    "clue": "Specialist who fits eyeglasses",
+    "answer": "optician",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "en_sehir_O_001",
+    "category": "sehir",
+    "letter": "O",
+    "rule": "starts",
+    "clue": "Capital city of Norway",
+    "answer": "oslo",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "en_yiyecek_icecek_O_001",
+    "category": "yiyecek_icecek",
+    "letter": "O",
+    "rule": "starts",
+    "clue": "Round citrus fruit rich in vitamin C",
+    "answer": "orange",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_esya_O_001",
+    "category": "esya",
+    "letter": "O",
+    "rule": "starts",
+    "clue": "Kitchen appliance used for baking",
+    "answer": "oven",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_spor_O_001",
+    "category": "spor",
+    "letter": "O",
+    "rule": "starts",
+    "clue": "Global athletic festival held every four years",
+    "answer": "olympics",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_genel_kultur_O_001",
+    "category": "genel_kultur",
+    "letter": "O",
+    "rule": "starts",
+    "clue": "Vast body of salt water between continents",
+    "answer": "ocean",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_hayvan_P_001",
+    "category": "hayvan",
+    "letter": "P",
+    "rule": "starts",
+    "clue": "Flightless black-and-white swimming bird",
+    "answer": "penguin",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_hayvan_P_002",
+    "category": "hayvan",
+    "letter": "P",
+    "rule": "starts",
+    "clue": "Colorful bird able to mimic speech",
+    "answer": "parrot",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_meslek_P_001",
+    "category": "meslek",
+    "letter": "P",
+    "rule": "starts",
+    "clue": "Person who flies an airplane",
+    "answer": "pilot",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_sehir_P_001",
+    "category": "sehir",
+    "letter": "P",
+    "rule": "starts",
+    "clue": "Capital city of France with the Eiffel Tower",
+    "answer": "paris",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_yiyecek_icecek_P_001",
+    "category": "yiyecek_icecek",
+    "letter": "P",
+    "rule": "starts",
+    "clue": "Baked flatbread topped with sauce and cheese",
+    "answer": "pizza",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_esya_P_001",
+    "category": "esya",
+    "letter": "P",
+    "rule": "starts",
+    "clue": "Wooden writing tool with graphite core",
+    "answer": "pencil",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_spor_P_001",
+    "category": "spor",
+    "letter": "P",
+    "rule": "starts",
+    "clue": "Team ball sport played on horseback",
+    "answer": "polo",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "en_genel_kultur_P_001",
+    "category": "genel_kultur",
+    "letter": "P",
+    "rule": "starts",
+    "clue": "Ancient triangular stone tomb in Egypt",
+    "answer": "pyramid",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_hayvan_Q_001",
+    "category": "hayvan",
+    "letter": "Q",
+    "rule": "starts",
+    "clue": "Small plump ground-dwelling bird",
+    "answer": "quail",
+    "accept": [],
+    "difficulty": 3
+  },
+  {
+    "id": "en_meslek_Q_001",
+    "category": "meslek",
+    "letter": "Q",
+    "rule": "starts",
+    "clue": "Key passing player in American football",
+    "answer": "quarterback",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "en_sehir_Q_001",
+    "category": "sehir",
+    "letter": "Q",
+    "rule": "starts",
+    "clue": "High-altitude capital of Ecuador",
+    "answer": "quito",
+    "accept": [],
+    "difficulty": 3
+  },
+  {
+    "id": "en_yiyecek_icecek_Q_001",
+    "category": "yiyecek_icecek",
+    "letter": "Q",
+    "rule": "starts",
+    "clue": "Savory baked egg and cream tart",
+    "answer": "quiche",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "en_esya_Q_001",
+    "category": "esya",
+    "letter": "Q",
+    "rule": "starts",
+    "clue": "Warm stitched blanket for a bed",
+    "answer": "quilt",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "en_spor_Q_001",
+    "category": "spor",
+    "letter": "Q",
+    "rule": "starts",
+    "clue": "Fictional broomstick sport turned real game",
+    "answer": "quidditch",
+    "accept": [],
+    "difficulty": 3
+  },
+  {
+    "id": "en_genel_kultur_Q_001",
+    "category": "genel_kultur",
+    "letter": "Q",
+    "rule": "starts",
+    "clue": "Female monarch ruling a kingdom",
+    "answer": "queen",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_hayvan_R_001",
+    "category": "hayvan",
+    "letter": "R",
+    "rule": "starts",
+    "clue": "Long-eared mammal that hops quickly",
+    "answer": "rabbit",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_meslek_R_001",
+    "category": "meslek",
+    "letter": "R",
+    "rule": "starts",
+    "clue": "Journalist who covers breaking news",
+    "answer": "reporter",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_sehir_R_001",
+    "category": "sehir",
+    "letter": "R",
+    "rule": "starts",
+    "clue": "Capital city of Italy with the Colosseum",
+    "answer": "rome",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_yiyecek_icecek_R_001",
+    "category": "yiyecek_icecek",
+    "letter": "R",
+    "rule": "starts",
+    "clue": "Tiny white staple grain eaten worldwide",
+    "answer": "rice",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_esya_R_001",
+    "category": "esya",
+    "letter": "R",
+    "rule": "starts",
+    "clue": "Flat tool for measuring length",
+    "answer": "ruler",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_spor_R_001",
+    "category": "spor",
+    "letter": "R",
+    "rule": "starts",
+    "clue": "Contact team sport played with an oval ball",
+    "answer": "rugby",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "en_genel_kultur_R_001",
+    "category": "genel_kultur",
+    "letter": "R",
+    "rule": "starts",
+    "clue": "Seven-color arc seen in the sky after rain",
+    "answer": "rainbow",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_hayvan_S_001",
+    "category": "hayvan",
+    "letter": "S",
+    "rule": "starts",
+    "clue": "Fast ocean predator with sharp teeth",
+    "answer": "shark",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_hayvan_S_002",
+    "category": "hayvan",
+    "letter": "S",
+    "rule": "starts",
+    "clue": "Bushy-tailed tree rodent that loves nuts",
+    "answer": "squirrel",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_meslek_S_001",
+    "category": "meslek",
+    "letter": "S",
+    "rule": "starts",
+    "clue": "Expert who conducts research and experiments",
+    "answer": "scientist",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_sehir_S_001",
+    "category": "sehir",
+    "letter": "S",
+    "rule": "starts",
+    "clue": "Capital city of South Korea",
+    "answer": "seoul",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "en_yiyecek_icecek_S_001",
+    "category": "yiyecek_icecek",
+    "letter": "S",
+    "rule": "starts",
+    "clue": "Warm liquid dish eaten with a spoon",
+    "answer": "soup",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_esya_S_001",
+    "category": "esya",
+    "letter": "S",
+    "rule": "starts",
+    "clue": "Two-bladed tool used for cutting paper",
+    "answer": "scissors",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_spor_S_001",
+    "category": "spor",
+    "letter": "S",
+    "rule": "starts",
+    "clue": "Sport of moving through water",
+    "answer": "swimming",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_genel_kultur_S_001",
+    "category": "genel_kultur",
+    "letter": "S",
+    "rule": "starts",
+    "clue": "Star at the center of our solar system",
+    "answer": "sun",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_hayvan_T_001",
+    "category": "hayvan",
+    "letter": "T",
+    "rule": "starts",
+    "clue": "Large striped wild cat native to Asia",
+    "answer": "tiger",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_meslek_T_001",
+    "category": "meslek",
+    "letter": "T",
+    "rule": "starts",
+    "clue": "Person who educates students at school",
+    "answer": "teacher",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_sehir_T_001",
+    "category": "sehir",
+    "letter": "T",
+    "rule": "starts",
+    "clue": "Capital city of Japan",
+    "answer": "tokyo",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_yiyecek_icecek_T_001",
+    "category": "yiyecek_icecek",
+    "letter": "T",
+    "rule": "starts",
+    "clue": "Warm drink brewed from dried leaves",
+    "answer": "tea",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_esya_T_001",
+    "category": "esya",
+    "letter": "T",
+    "rule": "starts",
+    "clue": "Flat piece of furniture supported by legs",
+    "answer": "table",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_spor_T_001",
+    "category": "spor",
+    "letter": "T",
+    "rule": "starts",
+    "clue": "Racket sport played across a net",
+    "answer": "tennis",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_genel_kultur_T_001",
+    "category": "genel_kultur",
+    "letter": "T",
+    "rule": "starts",
+    "clue": "Instrument used to observe distant stars",
+    "answer": "telescope",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "en_hayvan_U_001",
+    "category": "hayvan",
+    "letter": "U",
+    "rule": "starts",
+    "clue": "Spiny round sea creature on ocean floors",
+    "answer": "urchin",
+    "accept": [],
+    "difficulty": 3
+  },
+  {
+    "id": "en_meslek_U_001",
+    "category": "meslek",
+    "letter": "U",
+    "rule": "starts",
+    "clue": "Official who enforces rules in sports",
+    "answer": "umpire",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "en_sehir_U_001",
+    "category": "sehir",
+    "letter": "U",
+    "rule": "starts",
+    "clue": "Historic canal city in the Netherlands",
+    "answer": "utrecht",
+    "accept": [],
+    "difficulty": 3
+  },
+  {
+    "id": "en_yiyecek_icecek_U_001",
+    "category": "yiyecek_icecek",
+    "letter": "U",
+    "rule": "starts",
+    "clue": "Thick Japanese wheat noodles",
+    "answer": "udon",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "en_esya_U_001",
+    "category": "esya",
+    "letter": "U",
+    "rule": "starts",
+    "clue": "Folding shelter that blocks rain",
+    "answer": "umbrella",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_spor_U_001",
+    "category": "spor",
+    "letter": "U",
+    "rule": "starts",
+    "clue": "Fast non-contact flying disc team sport",
+    "answer": "ultimate",
+    "accept": [],
+    "difficulty": 3
+  },
+  {
+    "id": "en_genel_kultur_U_001",
+    "category": "genel_kultur",
+    "letter": "U",
+    "rule": "starts",
+    "clue": "All of space, stars, galaxies, and matter",
+    "answer": "universe",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "en_hayvan_V_001",
+    "category": "hayvan",
+    "letter": "V",
+    "rule": "starts",
+    "clue": "Large bird known for circling high in the sky",
+    "answer": "vulture",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "en_meslek_V_001",
+    "category": "meslek",
+    "letter": "V",
+    "rule": "starts",
+    "clue": "Doctor who treats sick animals",
+    "answer": "vet",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_sehir_V_001",
+    "category": "sehir",
+    "letter": "V",
+    "rule": "starts",
+    "clue": "Italian city famous for canals and gondolas",
+    "answer": "venice",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "en_yiyecek_icecek_V_001",
+    "category": "yiyecek_icecek",
+    "letter": "V",
+    "rule": "starts",
+    "clue": "Popular sweet flavoring from orchid pods",
+    "answer": "vanilla",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_esya_V_001",
+    "category": "esya",
+    "letter": "V",
+    "rule": "starts",
+    "clue": "Container used to hold cut flowers",
+    "answer": "vase",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_spor_V_001",
+    "category": "spor",
+    "letter": "V",
+    "rule": "starts",
+    "clue": "Team sport hitting a ball over a high net",
+    "answer": "volleyball",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_genel_kultur_V_001",
+    "category": "genel_kultur",
+    "letter": "V",
+    "rule": "starts",
+    "clue": "Mountain that erupts with lava and ash",
+    "answer": "volcano",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_hayvan_W_001",
+    "category": "hayvan",
+    "letter": "W",
+    "rule": "starts",
+    "clue": "Largest mammal living in the ocean",
+    "answer": "whale",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_meslek_W_001",
+    "category": "meslek",
+    "letter": "W",
+    "rule": "starts",
+    "clue": "Author of books, stories, or articles",
+    "answer": "writer",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_sehir_W_001",
+    "category": "sehir",
+    "letter": "W",
+    "rule": "starts",
+    "clue": "Capital city of Poland",
+    "answer": "warsaw",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "en_yiyecek_icecek_W_001",
+    "category": "yiyecek_icecek",
+    "letter": "W",
+    "rule": "starts",
+    "clue": "Essential clear drink for all life",
+    "answer": "water",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_esya_W_001",
+    "category": "esya",
+    "letter": "W",
+    "rule": "starts",
+    "clue": "Small timepiece worn on the wrist",
+    "answer": "watch",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_spor_W_001",
+    "category": "spor",
+    "letter": "W",
+    "rule": "starts",
+    "clue": "Ancient grappling sport on a mat",
+    "answer": "wrestling",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_genel_kultur_W_001",
+    "category": "genel_kultur",
+    "letter": "W",
+    "rule": "starts",
+    "clue": "Coldest season of the year",
+    "answer": "winter",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_hayvan_X_001",
+    "category": "hayvan",
+    "letter": "X",
+    "rule": "starts",
+    "clue": "African ground squirrel living in burrows",
+    "answer": "xerus",
+    "accept": [],
+    "difficulty": 3
+  },
+  {
+    "id": "en_meslek_X_001",
+    "category": "meslek",
+    "letter": "X",
+    "rule": "starts",
+    "clue": "Artist who carves woodblocks for printing",
+    "answer": "xylographer",
+    "accept": [],
+    "difficulty": 3
+  },
+  {
+    "id": "en_sehir_X_001",
+    "category": "sehir",
+    "letter": "X",
+    "rule": "starts",
+    "clue": "Chinese city famous for the Terracotta Army",
+    "answer": "xian",
+    "accept": [],
+    "difficulty": 3
+  },
+  {
+    "id": "en_yiyecek_icecek_X_001",
+    "category": "yiyecek_icecek",
+    "letter": "X",
+    "rule": "starts",
+    "clue": "Chinese variety of watermelon",
+    "answer": "xigua",
+    "accept": [],
+    "difficulty": 3
+  },
+  {
+    "id": "en_esya_X_001",
+    "category": "esya",
+    "letter": "X",
+    "rule": "starts",
+    "clue": "Musical instrument with wooden bars",
+    "answer": "xylophone",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "en_spor_X_001",
+    "category": "spor",
+    "letter": "X",
+    "rule": "starts",
+    "clue": "Cross-country endurance snow race",
+    "answer": "xc skiing",
+    "accept": [],
+    "difficulty": 3
+  },
+  {
+    "id": "en_genel_kultur_X_001",
+    "category": "genel_kultur",
+    "letter": "X",
+    "rule": "starts",
+    "clue": "Rare colorless chemical gas used in bright lamps",
+    "answer": "xenon",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "en_hayvan_Y_001",
+    "category": "hayvan",
+    "letter": "Y",
+    "rule": "starts",
+    "clue": "Long-haired ox living in Himalayan mountains",
+    "answer": "yak",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "en_meslek_Y_001",
+    "category": "meslek",
+    "letter": "Y",
+    "rule": "starts",
+    "clue": "Master or practitioner of yoga",
+    "answer": "yogi",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "en_sehir_Y_001",
+    "category": "sehir",
+    "letter": "Y",
+    "rule": "starts",
+    "clue": "Historic walled city in northern England",
+    "answer": "york",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "en_yiyecek_icecek_Y_001",
+    "category": "yiyecek_icecek",
+    "letter": "Y",
+    "rule": "starts",
+    "clue": "Creamy cultured dairy food",
+    "answer": "yogurt",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_esya_Y_001",
+    "category": "esya",
+    "letter": "Y",
+    "rule": "starts",
+    "clue": "Long spun thread used for knitting",
+    "answer": "yarn",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_spor_Y_001",
+    "category": "spor",
+    "letter": "Y",
+    "rule": "starts",
+    "clue": "Mind-body discipline of poses and breathing",
+    "answer": "yoga",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_genel_kultur_Y_001",
+    "category": "genel_kultur",
+    "letter": "Y",
+    "rule": "starts",
+    "clue": "Twelve months on the calendar",
+    "answer": "year",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_hayvan_Z_001",
+    "category": "hayvan",
+    "letter": "Z",
+    "rule": "starts",
+    "clue": "African horse with black and white stripes",
+    "answer": "zebra",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_meslek_Z_001",
+    "category": "meslek",
+    "letter": "Z",
+    "rule": "starts",
+    "clue": "Scientist who studies animals",
+    "answer": "zoologist",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "en_sehir_Z_001",
+    "category": "sehir",
+    "letter": "Z",
+    "rule": "starts",
+    "clue": "Largest city in Switzerland",
+    "answer": "zurich",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "en_yiyecek_icecek_Z_001",
+    "category": "yiyecek_icecek",
+    "letter": "Z",
+    "rule": "starts",
+    "clue": "Green summer squash used in cooking",
+    "answer": "zucchini",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "en_esya_Z_001",
+    "category": "esya",
+    "letter": "Z",
+    "rule": "starts",
+    "clue": "Fastener with interlocking teeth on clothes",
+    "answer": "zipper",
+    "accept": [],
+    "difficulty": 1
+  },
+  {
+    "id": "en_spor_Z_001",
+    "category": "spor",
+    "letter": "Z",
+    "rule": "starts",
+    "clue": "Energetic dance fitness workout",
+    "answer": "zumba",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "en_genel_kultur_Z_001",
+    "category": "genel_kultur",
+    "letter": "Z",
+    "rule": "starts",
+    "clue": "Number representing nothing",
+    "answer": "zero",
+    "accept": [],
+    "difficulty": 1
+  }
+]

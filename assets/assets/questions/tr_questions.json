@@ -1164,10 +1164,20 @@
     "category": "meslek",
     "letter": "Ğ",
     "rule": "contains",
-    "clue": "Okulda ders anlatan eğitimci",
-    "answer": "öğretmen",
+    "clue": "Spor, sanat veya meslek öğreten kişi",
+    "answer": "eğitmen",
     "accept": [],
     "difficulty": 1
+  },
+  {
+    "id": "tr_meslek_Ğ_002",
+    "category": "meslek",
+    "letter": "Ğ",
+    "rule": "contains",
+    "clue": "Hastane veya klinikte çalışan uzman",
+    "answer": "sağlıkçı",
+    "accept": [],
+    "difficulty": 2
   },
   {
     "id": "tr_sehir_Ğ_001",
@@ -1194,13 +1204,23 @@
     "category": "yiyecek_icecek",
     "letter": "Ğ",
     "rule": "contains",
-    "clue": "Sütten mayalanarak yapılan beyaz gıda",
-    "answer": "yoğurt",
+    "clue": "Doğrarken göz yaşartan keskin kokulu sebze",
+    "answer": "soğan",
     "accept": [],
     "difficulty": 1
   },
   {
     "id": "tr_yiyecek_icecek_Ğ_002",
+    "category": "yiyecek_icecek",
+    "letter": "Ğ",
+    "rule": "contains",
+    "clue": "Dikenli çalılarda yetişen koyu mor meyve",
+    "answer": "böğürtlen",
+    "accept": [],
+    "difficulty": 2
+  },
+  {
+    "id": "tr_yiyecek_icecek_Ğ_003",
     "category": "yiyecek_icecek",
     "letter": "Ğ",
     "rule": "contains",
